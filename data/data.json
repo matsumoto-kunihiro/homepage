@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-29T09:49:50.953Z",
+  "updatedAt": "2026-11-29T21:44:41.725Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-11-29T09:49:50.953Z",
+      "at": "2026-11-29T21:44:41.725Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-11-29T09:49:50.953Z",
-      "count": 7
+      "at": "2026-11-29T21:44:41.725Z",
+      "count": 5
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-11-29T09:49:50.953Z",
-      "count": 21
+      "at": "2026-11-29T21:44:41.725Z",
+      "count": 15
     }
   },
   "cityNews": [
@@ -230,13 +230,6 @@
     },
     {
       "date": "2026-11-17",
-      "title": "【申込延長11月18日まで】「スポーツ能力測定会」参加者を募集しています！",
-      "url": "https://www.city.sakata.lg.jp/bunka/sports/sportsevent/20221127sokuteikai.html",
-      "category": "文化・スポーツ",
-      "deadline": "2026-11-29"
-    },
-    {
-      "date": "2026-11-17",
       "title": "強風による松くい虫被害木の倒木・落下にご注意ください",
       "url": "https://www.city.sakata.lg.jp/bousai/bousai/bousaijyoho/kikikanrimatsugare.html",
       "category": "防災",
@@ -297,6 +290,13 @@
       "url": "https://www.city.sakata.lg.jp/bunka/kokusaikouryukyokai/awardceremony2026.html",
       "category": "文化・スポーツ",
       "deadline": "2026-12-13"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "【酒田勤労者福祉センター】メンテナンスのためシステム予約を一時停止します",
+      "url": "https://www.city.sakata.lg.jp/shisei/shisetsu/kanrenshisetsu/kinrousyafukusi.html",
+      "category": "市政",
+      "deadline": "2027-01-03"
     }
   ],
   "machiiroEvents": [
@@ -330,101 +330,19 @@
     },
     {
       "date": "2026-10-23",
-      "title": "東京藝大連携企画《酒田みらい見本市》を開催します！",
-      "url": "https://www.city.sakata.lg.jp/bunka/geijyutsu/tenjievent/mihonichi.html",
-      "genre": "イベント",
-      "deadline": "2026-11-29"
-    },
-    {
-      "date": "2026-10-23",
       "title": "休日結婚相談会を12月13日に開催します",
       "url": "https://www.city.sakata.lg.jp/kurashi/kekkon/soudankai.html",
       "genre": "イベント",
       "deadline": "2026-12-13"
-    },
-    {
-      "date": "2026-10-20",
-      "title": "第59回ひらた文化祭のご案内",
-      "url": "https://www.city.sakata.lg.jp/bunka/geijyutsu/tenjievent/hirata_bunkasai.html",
-      "genre": "イベント",
-      "deadline": "2026-11-29"
     }
   ],
   "myplEvents": [
-    {
-      "title": "外村理紗＆小林愛実 デュオ・リサイタル",
-      "url": "https://sakata.mypl.net/event/00000475460/",
-      "category": "音楽イベント、コンサート、ライブ",
-      "shop": "",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "dateText": "2026年11月29日(日) 開演14：00（開場13：15）",
-      "place": "酒田市民会館「希望ホール」",
-      "price": "一般4,800円、学生（25歳以下）2,500円",
-      "periodEnd": "2026-11-29",
-      "periodStart": "2026-11-29"
-    },
-    {
-      "title": "まちの「やってみたい」が集まる「酒田みらい見本市」",
-      "url": "https://sakata.mypl.net/event/00000480092/",
-      "category": "スクール、体験",
-      "shop": "",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "dateText": "2026年11月21日(土) ～ 11月29日(日) 10：00～17：00",
-      "place": "旧加藤邸",
-      "price": "入場無料",
-      "periodStart": "2026-11-21",
-      "periodEnd": "2026-11-29"
-    },
-    {
-      "title": "MY English School SHONAI Christmas Village",
-      "url": "https://sakata.mypl.net/event/00000480330/",
-      "category": "季節のイベント、行事",
-      "shop": "",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "dateText": "2026年11月29日(日) 11：00～15：00",
-      "place": "酒田駅前交流拠点施設ミライニ",
-      "price": "入場無料（一部のアクティビティは有料）",
-      "periodEnd": "2026-11-29",
-      "periodStart": "2026-11-29"
-    },
-    {
-      "title": "庄内恋する作戦会議～恋活・婚活を始めたいあなたへ～",
-      "url": "https://sakata.mypl.net/event/00000480392/",
-      "category": "その他",
-      "shop": "",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "dateText": "2026年11月29日(日) 12:00～17:00",
-      "place": "イオンモール三川",
-      "price": "無料",
-      "periodEnd": "2026-11-29",
-      "periodStart": "2026-11-29"
-    },
-    {
-      "title": "フリー撮影会",
-      "url": "https://sakata.mypl.net/shop/00000377584/news?d=3128142",
-      "category": "お店のイベント",
-      "shop": "Lachouette.TAMAHIME",
-      "start": "2026-11-29",
-      "end": "2026-11-29"
-    },
-    {
-      "title": "ポイント10倍デー",
-      "url": "https://sakata.mypl.net/shop/00000356158/news?d=3464641",
-      "category": "お店のイベント",
-      "shop": "和豚もちぶた 直売所",
-      "start": "2026-11-29",
-      "end": "2026-11-29"
-    },
     {
       "title": "本間家の浮世絵",
       "url": "https://sakata.mypl.net/event/00000479154/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-11-29",
+      "start": "2026-11-30",
       "end": "2026-12-14",
       "dateText": "2026年10月31日(土) ～ 12月14日(月) 休館日 11月無休、12月毎週火曜・水曜休館 開館時間 9：00～16：30(最終入館16：00) ※ナイトミュージアム開…",
       "place": "本間美術館",
@@ -437,8 +355,8 @@
       "url": "https://sakata.mypl.net/event/00000478119/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-11-29",
-      "end": "2026-12-28",
+      "start": "2026-11-30",
+      "end": "2026-12-29",
       "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
       "place": "酒田市文化資料館光丘文庫",
       "price": "無料",
