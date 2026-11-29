@@ -1,23 +1,30 @@
 {
-  "updatedAt": "2026-11-29T03:47:27.289Z",
+  "updatedAt": "2026-11-29T09:49:50.953Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-11-29T03:47:27.289Z",
+      "at": "2026-11-29T09:49:50.953Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-11-29T03:47:27.289Z",
+      "at": "2026-11-29T09:49:50.953Z",
       "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-11-29T03:47:27.289Z",
+      "at": "2026-11-29T09:49:50.953Z",
       "count": 21
     }
   },
   "cityNews": [
+    {
+      "date": "2026-11-29",
+      "title": "市長公務日程",
+      "url": "https://www.city.sakata.lg.jp/shisei/shicyou/koumunittei07.html",
+      "category": "市政",
+      "deadline": null
+    },
     {
       "date": "2026-11-27",
       "title": "平田総合支所広報紙「タウンNEWSひらた」",
@@ -150,13 +157,6 @@
       "url": "https://www.city.sakata.lg.jp/sangyo/mtsuri/matsu_illumination.html",
       "category": "産業・観光",
       "deadline": "2026-12-19"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "市長公務日程",
-      "url": "https://www.city.sakata.lg.jp/shisei/shicyou/koumunittei07.html",
-      "category": "市政",
-      "deadline": null
     },
     {
       "date": "2026-11-22",
