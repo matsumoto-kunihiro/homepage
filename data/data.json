@@ -1,23 +1,100 @@
 {
-  "updatedAt": "2026-11-30T10:16:39.212Z",
+  "updatedAt": "2026-11-30T21:54:16.266Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-11-30T10:16:39.212Z",
+      "at": "2026-11-30T21:54:16.266Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-11-30T10:16:39.212Z",
+      "at": "2026-11-30T21:54:16.266Z",
       "count": 5
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-11-30T10:16:39.212Z",
+      "at": "2026-11-30T21:54:16.266Z",
       "count": 16
     }
   },
   "cityNews": [
+    {
+      "date": "2026-12-01",
+      "title": "庄内浜で獲れる旬の魚（12月）",
+      "url": "https://www.city.sakata.lg.jp/sangyo/suisangyo/shonaisansuisanbutsu/norin04-suisan01.html",
+      "category": "産業・観光",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "告示646号 自動販売機設置に係る行政財産の貸付け（令和8年度その1）",
+      "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukoukoku/jidouhanbaikiR0801.html",
+      "category": "市政",
+      "deadline": "2026-12-21"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "ノロウイルスに注意しましょう！",
+      "url": "https://www.city.sakata.lg.jp/kenko/iryo/kansen/kenko022017050909355.html",
+      "category": "健康・福祉",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "さかた農林水産業お役立ち情報",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/nosanbutsu/nosei_AFFinfo.html",
+      "category": "産業・観光",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "自動販売機設置に係る入札等のお知らせ",
+      "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukoukoku/jihanki_portal.html",
+      "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "食中毒に注意しましょう",
+      "url": "https://www.city.sakata.lg.jp/kenko/iryo/kansen/kenko20240314.html",
+      "category": "健康・福祉",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "休日診療所からのお知らせ",
+      "url": "https://www.city.sakata.lg.jp/kenko/iryo/iryokikan/shinryojyo/shinryoujyo-oshirase.html",
+      "category": "健康・福祉",
+      "deadline": "2027-01-03"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "給食に関するおたよりを掲載します",
+      "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/kyushoku-tayori.html",
+      "category": "子育て・教育",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "年末年始の休日歯科診療開設日のお知らせ",
+      "url": "https://www.city.sakata.lg.jp/kenko/iryo/iryokikan/shinryojyo/kyuujitu-sikatouban.html",
+      "category": "健康・福祉",
+      "deadline": "2027-01-03"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "年末年始のごみ収集・し尿くみ取りについて",
+      "url": "https://www.city.sakata.lg.jp/kurashi/gomi/shinyo/nenmatunensi.html",
+      "category": "くらし",
+      "deadline": "2026-12-31"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "ひきこもり相談会の開催",
+      "url": "https://www.city.sakata.lg.jp/kenko/chiikifukushi/fukushi/hikikomori-soudankai.html",
+      "category": "健康・福祉",
+      "deadline": "2026-12-21"
+    },
     {
       "date": "2026-11-30",
       "title": "女性のための防災セミナー「はな咲く減災～その時、自信を持って動けるわたしへ～」",
@@ -220,83 +297,6 @@
       "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/railway/restart-campaign.html",
       "category": "産業・観光",
       "deadline": "2027-01-31"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "食改さんのおすすめレシピ",
-      "url": "https://www.city.sakata.lg.jp/kenko/kenko/eiyo_syokuseikatsu/kakusyuresipi.html",
-      "category": "健康・福祉",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-19",
-      "title": "職場における働く女性の健康支援について",
-      "url": "https://www.city.sakata.lg.jp/kurashi/danjyo/hatarakujyosei_kenko.html",
-      "category": "くらし",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-19",
-      "title": "給食に関するおたよりを掲載します",
-      "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/kyushoku-tayori.html",
-      "category": "子育て・教育",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-18",
-      "title": "最高裁判決に伴う生活保護費追加給付の申出受付について",
-      "url": "https://www.city.sakata.lg.jp/kenko/chiikifukushi/seikatsuyougo/tsuikakyuhu.html",
-      "category": "健康・福祉",
-      "deadline": "2027-03-31"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "チェリアフェスティバル山形2026講演会のアーカイブ配信を行っています",
-      "url": "https://www.city.sakata.lg.jp/kurashi/danjyo/cheria_festival.html",
-      "category": "くらし",
-      "deadline": "2026-12-13"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "強風による松くい虫被害木の倒木・落下にご注意ください",
-      "url": "https://www.city.sakata.lg.jp/bousai/bousai/bousaijyoho/kikikanrimatsugare.html",
-      "category": "防災",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-17",
-      "title": "「災害時返却カーリース自治体プラン」を活用した公用車を導入しました",
-      "url": "https://www.city.sakata.lg.jp/shisei/shisetsu/somu02202611122142.html",
-      "category": "市政",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-16",
-      "title": "酒田市住宅リフォーム総合支援事業",
-      "url": "https://www.city.sakata.lg.jp/jyutaku/jyutaku/jyutakushikin/reform.html",
-      "category": "住まい・環境",
-      "deadline": "2027-04-17"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "離乳食教室参加者募集",
-      "url": "https://www.city.sakata.lg.jp/kenko/kenko/kakusyukouza/rinyusyoku.html",
-      "category": "健康・福祉",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-16",
-      "title": "子育てをする「パパ・ママ」のための小児・乳幼児の救急講習会を開催しました",
-      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/shobo0520190820.html",
-      "category": "防災",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-13",
-      "title": "「くるみん」「ユースエール」市内認定企業が増えました！",
-      "url": "https://www.city.sakata.lg.jp/sangyo/roudo/shoko02202611youth.html",
-      "category": "産業・観光",
-      "deadline": null
     }
   ],
   "machiiroEvents": [
@@ -342,7 +342,7 @@
       "url": "https://sakata.mypl.net/event/00000479154/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-11-30",
+      "start": "2026-12-01",
       "end": "2026-12-14",
       "dateText": "2026年10月31日(土) ～ 12月14日(月) 休館日 11月無休、12月毎週火曜・水曜休館 開館時間 9：00～16：30(最終入館16：00) ※ナイトミュージアム開…",
       "place": "本間美術館",
@@ -351,25 +351,25 @@
       "periodEnd": "2026-12-14"
     },
     {
-      "title": "企画展「酒田市大火から50年―1976.10.29 忘れない 猛火の記憶と復興までの歩みー」",
-      "url": "https://sakata.mypl.net/event/00000478119/",
-      "category": "展覧会",
-      "shop": "",
-      "start": "2026-11-30",
-      "end": "2026-12-29",
-      "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
-      "place": "酒田市文化資料館光丘文庫",
-      "price": "無料",
-      "periodStart": "2026-10-03",
-      "periodEnd": "2027-02-14"
-    },
-    {
       "title": "玉芳庵イベント",
       "url": "https://sakata.mypl.net/shop/00000371435/news?d=3441189",
       "category": "お店のイベント",
       "shop": "酒田玉泉院",
       "start": "2026-12-01",
       "end": "2026-12-24"
+    },
+    {
+      "title": "企画展「酒田市大火から50年―1976.10.29 忘れない 猛火の記憶と復興までの歩みー」",
+      "url": "https://sakata.mypl.net/event/00000478119/",
+      "category": "展覧会",
+      "shop": "",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
+      "place": "酒田市文化資料館光丘文庫",
+      "price": "無料",
+      "periodStart": "2026-10-03",
+      "periodEnd": "2027-02-14"
     },
     {
       "title": "庄内浜の海岸林と海ごみ ーその現状と再生を考えるー",
