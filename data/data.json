@@ -1,23 +1,65 @@
 {
-  "updatedAt": "2026-11-30T21:54:16.266Z",
+  "updatedAt": "2026-12-01T04:46:44.313Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-11-30T21:54:16.266Z",
+      "at": "2026-12-01T04:46:44.313Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-11-30T21:54:16.266Z",
-      "count": 5
+      "at": "2026-12-01T04:46:44.313Z",
+      "count": 6
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-11-30T21:54:16.266Z",
+      "at": "2026-12-01T04:46:44.313Z",
       "count": 16
     }
   },
   "cityNews": [
+    {
+      "date": "2026-12-01",
+      "title": "公園の利用制限について",
+      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
+      "category": "住まい・環境",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "酒田市広報最新号",
+      "url": "https://www.city.sakata.lg.jp/shisei/kouho/kouhosakata/kohosaishin.html",
+      "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "酒田市プレスリリース",
+      "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html",
+      "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "令和9年度職員採用12月募集開始",
+      "url": "https://www.city.sakata.lg.jp/shisei/shisyokuin/saiyoushiken/jinjisaiyoguide2026.html",
+      "category": "市政",
+      "deadline": "2027-05-29"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "「酒田市くらしの便利帳」を全世帯に配布します",
+      "url": "https://www.city.sakata.lg.jp/shisei/kouho/sakata_benricho.html",
+      "category": "市政",
+      "deadline": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "令和9年度版子育てガイドブックの発行について",
+      "url": "https://www.city.sakata.lg.jp/kosodate/kosodate/kosodate20170127.html",
+      "category": "子育て・教育",
+      "deadline": null
+    },
     {
       "date": "2026-12-01",
       "title": "庄内浜で獲れる旬の魚（12月）",
@@ -97,10 +139,31 @@
     },
     {
       "date": "2026-11-30",
+      "title": "小・中学校における感染症による臨時休業等の状況について",
+      "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/gakko0320251118.html",
+      "category": "子育て・教育",
+      "deadline": "2026-12-02"
+    },
+    {
+      "date": "2026-11-30",
       "title": "女性のための防災セミナー「はな咲く減災～その時、自信を持って動けるわたしへ～」",
       "url": "https://www.city.sakata.lg.jp/kurashi/danjyo/ken_joseibousai.html",
       "category": "くらし",
       "deadline": "2027-02-20"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "入札・契約",
+      "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukeiyaku.html",
+      "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-11-30",
+      "title": "夜間納税相談窓口の開設について",
+      "url": "https://www.city.sakata.lg.jp/kurashi/zeikin/nouzei/yakannouzeisoudan.html",
+      "category": "くらし",
+      "deadline": null
     },
     {
       "date": "2026-11-30",
@@ -115,6 +178,13 @@
       "url": "https://www.city.sakata.lg.jp/kurashi/danjyo/withletter_hakkou.html",
       "category": "くらし",
       "deadline": null
+    },
+    {
+      "date": "2026-11-30",
+      "title": "「もしも」を「いつも」に～日常の延長で考える防災～",
+      "url": "https://www.city.sakata.lg.jp/kurashi/danjyo/ken_bousaikouza.html",
+      "category": "くらし",
+      "deadline": "2027-01-30"
     },
     {
       "date": "2026-11-30",
@@ -156,20 +226,6 @@
       "title": "令和6年7月大雨災害の被害を受けた各種インフラの復旧状況",
       "url": "https://www.city.sakata.lg.jp/bousai/R60725ooame/R6hukkyu.html",
       "category": "防災",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-27",
-      "title": "令和9年度職員採用（12月分）掲載",
-      "url": "https://www.city.sakata.lg.jp/shisei/shisyokuin/saiyoushiken/jinjisaiyoguide2026.html",
-      "category": "市政",
-      "deadline": "2027-05-29"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "入札・契約",
-      "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukeiyaku.html",
-      "category": "市政",
       "deadline": null
     },
     {
@@ -236,67 +292,11 @@
       "deadline": null
     },
     {
-      "date": "2026-11-25",
-      "title": "酒田市プレスリリース",
-      "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html",
-      "category": "市政",
-      "deadline": null
-    },
-    {
       "date": "2026-11-24",
       "title": "避難所におけるペット同行避難に関するガイドライン",
       "url": "https://www.city.sakata.lg.jp/bousai/bousai/hinanjyo/pet_guideline.html",
       "category": "防災",
       "deadline": null
-    },
-    {
-      "date": "2026-11-24",
-      "title": "東北公益文科大学新着情報（課題挑戦型インターンシップについて）",
-      "url": "https://www.city.sakata.lg.jp/kosodate/kouekibunka/koekidaikanrenjoho/koekiUV.html",
-      "category": "子育て・教育",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-24",
-      "title": "ウェルカム・松山・イルミネーション",
-      "url": "https://www.city.sakata.lg.jp/sangyo/mtsuri/matsu_illumination.html",
-      "category": "産業・観光",
-      "deadline": "2026-12-19"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "給食に使用する食品の産地公表について",
-      "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/kyushoku-sanchi.html",
-      "category": "子育て・教育",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-20",
-      "title": "令和9年酒田市二十歳を祝う成人の集い（旧称：成人式）について",
-      "url": "https://www.city.sakata.lg.jp/kosodate/syakaikyoiku/syogaigakusyu/sakatashiseizinshiki.html",
-      "category": "子育て・教育",
-      "deadline": "2027-05-04"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "「さかポス」にみなさんの声をお寄せください",
-      "url": "https://www.city.sakata.lg.jp/shisei/shiminsankasuishin/sakata-liqlid.html",
-      "category": "市政",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-20",
-      "title": "松山の宝 茶話会",
-      "url": "https://www.city.sakata.lg.jp/sangyo/mtsuri/bosyuu/matsuyama_sawakai.html",
-      "category": "産業・観光",
-      "deadline": "2026-12-19"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "陸羽西線に乗って酒田をお得に味わおうキャンペーンを実施します！",
-      "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/railway/restart-campaign.html",
-      "category": "産業・観光",
-      "deadline": "2027-01-31"
     }
   ],
   "machiiroEvents": [
@@ -320,6 +320,13 @@
       "url": "https://www.city.sakata.lg.jp/shisei/fukushicyou/tubuyakibar2023.html",
       "genre": "イベント",
       "deadline": "2026-12-10"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "公園ニュース（光ケ丘公園の利用制限の解除について）",
+      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouennews.html",
+      "genre": "イベント",
+      "deadline": null
     },
     {
       "date": "2026-10-27",
