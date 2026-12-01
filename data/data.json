@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-01T11:15:55.520Z",
+  "updatedAt": "2026-12-01T22:40:08.278Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-01T11:15:55.520Z",
+      "at": "2026-12-01T22:40:08.278Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-01T11:15:55.520Z",
+      "at": "2026-12-01T22:40:08.278Z",
       "count": 6
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-01T11:15:55.520Z",
+      "at": "2026-12-01T22:40:08.278Z",
       "count": 17
     }
   },
@@ -52,13 +52,6 @@
       "url": "https://www.city.sakata.lg.jp/shisei/shisyokuin/saiyoushiken/jinjisaiyoguide2026.html",
       "category": "市政",
       "deadline": "2027-05-29"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "「酒田市くらしの便利帳」を全世帯に配布します",
-      "url": "https://www.city.sakata.lg.jp/shisei/kouho/sakata_benricho.html",
-      "category": "市政",
-      "deadline": "2026-12-01"
     },
     {
       "date": "2026-12-01",
@@ -297,6 +290,13 @@
       "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/nosanbutsu/nourintokei.html",
       "category": "産業・観光",
       "deadline": null
+    },
+    {
+      "date": "2026-11-24",
+      "title": "避難所におけるペット同行避難に関するガイドライン",
+      "url": "https://www.city.sakata.lg.jp/bousai/bousai/hinanjyo/pet_guideline.html",
+      "category": "防災",
+      "deadline": null
     }
   ],
   "machiiroEvents": [
@@ -349,7 +349,7 @@
       "url": "https://sakata.mypl.net/event/00000479154/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-12-01",
+      "start": "2026-12-02",
       "end": "2026-12-14",
       "dateText": "2026年10月31日(土) ～ 12月14日(月) 休館日 11月無休、12月毎週火曜・水曜休館 開館時間 9：00～16：30(最終入館16：00) ※ナイトミュージアム開…",
       "place": "本間美術館",
@@ -358,20 +358,12 @@
       "periodEnd": "2026-12-14"
     },
     {
-      "title": "玉芳庵イベント",
-      "url": "https://sakata.mypl.net/shop/00000371435/news?d=3441189",
-      "category": "お店のイベント",
-      "shop": "酒田玉泉院",
-      "start": "2026-12-01",
-      "end": "2026-12-24"
-    },
-    {
       "title": "企画展「酒田市大火から50年―1976.10.29 忘れない 猛火の記憶と復興までの歩みー」",
       "url": "https://sakata.mypl.net/event/00000478119/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-12-01",
-      "end": "2026-12-30",
+      "start": "2026-12-02",
+      "end": "2026-12-31",
       "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
       "place": "酒田市文化資料館光丘文庫",
       "price": "無料",
@@ -383,8 +375,8 @@
       "url": "https://sakata.mypl.net/event/00000480956/",
       "category": "写真、アート展",
       "shop": "",
-      "start": "2026-12-01",
-      "end": "2026-12-30",
+      "start": "2026-12-02",
+      "end": "2026-12-31",
       "dateText": "2026年10月17日(土) ～ 2027年1月17日(日) 9：00～17：00（入館は16：30まで） ※月曜休館（12月～1月） ※年末年始12月28日（月）～1月4日（…",
       "place": "土門拳写真美術館",
       "price": "一般900円、高校生450円、中学生以下無料",
@@ -461,6 +453,14 @@
       "price": "1人2,000円（材料費・体験料）",
       "periodEnd": "2026-12-06",
       "periodStart": "2026-12-06"
+    },
+    {
+      "title": "玉芳庵イベント",
+      "url": "https://sakata.mypl.net/shop/00000371435/news?d=3441189",
+      "category": "お店のイベント",
+      "shop": "酒田玉泉院",
+      "start": "2026-12-07",
+      "end": "2026-12-24"
     },
     {
       "title": "まほうのじゅうたんおはなし会",
