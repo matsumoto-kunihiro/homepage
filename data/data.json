@@ -1,36 +1,57 @@
 {
-  "updatedAt": "2026-12-01T22:40:08.278Z",
+  "updatedAt": "2026-12-02T04:54:30.821Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-01T22:40:08.278Z",
+      "at": "2026-12-02T04:54:30.821Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-01T22:40:08.278Z",
+      "at": "2026-12-02T04:54:30.821Z",
       "count": 6
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-01T22:40:08.278Z",
+      "at": "2026-12-02T04:54:30.821Z",
       "count": 17
     }
   },
   "cityNews": [
+    {
+      "date": "2026-12-02",
+      "title": "公園の利用制限について",
+      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
+      "category": "住まい・環境",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-02",
+      "title": "「酒田地区消防音楽隊ふれあいコンサート」の開催について",
+      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/hureaiconcert.html",
+      "category": "防災",
+      "deadline": "2027-02-06"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "令和8年度酒田市功労表彰・市民表彰",
+      "url": "https://www.city.sakata.lg.jp/shisei/commendation/somu0220241105.html",
+      "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-02",
+      "title": "酒田市住宅リフォーム総合支援事業",
+      "url": "https://www.city.sakata.lg.jp/jyutaku/jyutaku/jyutakushikin/reform.html",
+      "category": "住まい・環境",
+      "deadline": "2027-04-17"
+    },
     {
       "date": "2026-12-01",
       "title": "小・中学校における感染症による臨時休業等の状況について",
       "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/gakko0320251118.html",
       "category": "子育て・教育",
       "deadline": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "公園の利用制限について",
-      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
-      "category": "住まい・環境",
-      "deadline": null
     },
     {
       "date": "2026-12-01",
@@ -62,10 +83,24 @@
     },
     {
       "date": "2026-12-01",
+      "title": "【お知らせ】消防本部駐車場の凍結にご注意ください",
+      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/shobo02202512121629.html",
+      "category": "防災",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-01",
       "title": "庄内浜で獲れる旬の魚（12月）",
       "url": "https://www.city.sakata.lg.jp/sangyo/suisangyo/shonaisansuisanbutsu/norin04-suisan01.html",
       "category": "産業・観光",
       "deadline": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "ネーミングライツパートナーを募集します",
+      "url": "https://www.city.sakata.lg.jp/shisei/kaikaku/advertisement/NamingRight.html",
+      "category": "市政",
+      "deadline": "2027-01-15"
     },
     {
       "date": "2026-12-01",
@@ -261,41 +296,6 @@
       "title": "市議会日程を掲載しました",
       "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/gikainittei.html",
       "category": "市政",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-26",
-      "title": "【次回開催日：12月10日（木曜）】つぶやきBARを開催します",
-      "url": "https://www.city.sakata.lg.jp/shisei/fukushicyou/tubuyakibar2023.html",
-      "category": "市政",
-      "deadline": "2026-12-10"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "12月3日から9日は障がい者週間・ 12月は山形県障がい者差別解消強化月間です",
-      "url": "https://www.city.sakata.lg.jp/kenko/syogaifukushi/fukushi03202611.html",
-      "category": "健康・福祉",
-      "deadline": "2026-12-16"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "冬期間における踏切事故にご注意ください",
-      "url": "https://www.city.sakata.lg.jp/kurashi/koutsuanzen/kotsuanzen/humikiriziko.html",
-      "category": "くらし",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-25",
-      "title": "酒田市の農林水産業（統計）",
-      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/nosanbutsu/nourintokei.html",
-      "category": "産業・観光",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-24",
-      "title": "避難所におけるペット同行避難に関するガイドライン",
-      "url": "https://www.city.sakata.lg.jp/bousai/bousai/hinanjyo/pet_guideline.html",
-      "category": "防災",
       "deadline": null
     }
   ],
