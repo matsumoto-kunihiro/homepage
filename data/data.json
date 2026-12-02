@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-02T11:12:10.304Z",
+  "updatedAt": "2026-12-02T22:47:25.467Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-02T11:12:10.304Z",
+      "at": "2026-12-02T22:47:25.467Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-02T11:12:10.304Z",
+      "at": "2026-12-02T22:47:25.467Z",
       "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-02T11:12:10.304Z",
+      "at": "2026-12-02T22:47:25.467Z",
       "count": 18
     }
   },
@@ -45,13 +45,6 @@
       "url": "https://www.city.sakata.lg.jp/jyutaku/jyutaku/jyutakushikin/reform.html",
       "category": "住まい・環境",
       "deadline": "2027-04-17"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "小・中学校における感染症による臨時休業等の状況について",
-      "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/gakko0320251118.html",
-      "category": "子育て・教育",
-      "deadline": "2026-12-02"
     },
     {
       "date": "2026-12-01",
@@ -297,6 +290,13 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/saiyou.html",
       "category": "防災",
       "deadline": null
+    },
+    {
+      "date": "2026-11-26",
+      "title": "はっぴいバザー開催のお知らせ",
+      "url": "https://www.city.sakata.lg.jp/kenko/syogaifukushi/baza-kaisai.html",
+      "category": "健康・福祉",
+      "deadline": "2026-12-18"
     }
   ],
   "machiiroEvents": [
@@ -356,7 +356,7 @@
       "url": "https://sakata.mypl.net/event/00000479154/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-12-02",
+      "start": "2026-12-03",
       "end": "2026-12-14",
       "dateText": "2026年10月31日(土) ～ 12月14日(月) 休館日 11月無休、12月毎週火曜・水曜休館 開館時間 9：00～16：30(最終入館16：00) ※ナイトミュージアム開…",
       "place": "本間美術館",
@@ -369,8 +369,8 @@
       "url": "https://sakata.mypl.net/event/00000478119/",
       "category": "展覧会",
       "shop": "",
-      "start": "2026-12-02",
-      "end": "2026-12-31",
+      "start": "2026-12-03",
+      "end": "2027-01-01",
       "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
       "place": "酒田市文化資料館光丘文庫",
       "price": "無料",
@@ -382,8 +382,8 @@
       "url": "https://sakata.mypl.net/event/00000480956/",
       "category": "写真、アート展",
       "shop": "",
-      "start": "2026-12-02",
-      "end": "2026-12-31",
+      "start": "2026-12-03",
+      "end": "2027-01-01",
       "dateText": "2026年10月17日(土) ～ 2027年1月17日(日) 9：00～17：00（入館は16：30まで） ※月曜休館（12月～1月） ※年末年始12月28日（月）～1月4日（…",
       "place": "土門拳写真美術館",
       "price": "一般900円、高校生450円、中学生以下無料",
