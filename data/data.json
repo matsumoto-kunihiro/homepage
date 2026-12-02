@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-02T04:54:30.821Z",
+  "updatedAt": "2026-12-02T11:12:10.304Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-02T04:54:30.821Z",
+      "at": "2026-12-02T11:12:10.304Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-02T04:54:30.821Z",
-      "count": 6
+      "at": "2026-12-02T11:12:10.304Z",
+      "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-02T04:54:30.821Z",
-      "count": 17
+      "at": "2026-12-02T11:12:10.304Z",
+      "count": 18
     }
   },
   "cityNews": [
@@ -52,6 +52,13 @@
       "url": "https://www.city.sakata.lg.jp/kosodate/kyouiku/school/gakko0320251118.html",
       "category": "子育て・教育",
       "deadline": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "「SAKATA PR動画コンテスト in English 2026」上映審査会＆表彰式を開催します！",
+      "url": "https://www.city.sakata.lg.jp/bunka/kokusaikouryukyokai/awardceremony2026.html",
+      "category": "文化・スポーツ",
+      "deadline": "2026-12-13"
     },
     {
       "date": "2026-12-01",
@@ -174,6 +181,13 @@
     },
     {
       "date": "2026-11-30",
+      "title": "陸羽西線に乗って酒田をお得に味わおうキャンペーンを実施します！",
+      "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/railway/restart-campaign.html",
+      "category": "産業・観光",
+      "deadline": "2027-01-31"
+    },
+    {
+      "date": "2026-11-30",
       "title": "女性のための防災セミナー「はな咲く減災～その時、自信を持って動けるわたしへ～」",
       "url": "https://www.city.sakata.lg.jp/kurashi/danjyo/ken_joseibousai.html",
       "category": "くらし",
@@ -283,29 +297,22 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/saiyou.html",
       "category": "防災",
       "deadline": null
-    },
-    {
-      "date": "2026-11-26",
-      "title": "はっぴいバザー開催のお知らせ",
-      "url": "https://www.city.sakata.lg.jp/kenko/syogaifukushi/baza-kaisai.html",
-      "category": "健康・福祉",
-      "deadline": "2026-12-18"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "市議会日程を掲載しました",
-      "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/gikainittei.html",
-      "category": "市政",
-      "deadline": null
     }
   ],
   "machiiroEvents": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "公園の利用制限について",
       "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
       "genre": "イベント",
       "deadline": null
+    },
+    {
+      "date": "2026-12-02",
+      "title": "「酒田地区消防音楽隊ふれあいコンサート」の開催について",
+      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/hureaiconcert.html",
+      "genre": "イベント",
+      "deadline": "2027-02-06"
     },
     {
       "date": "2026-11-26",
@@ -519,6 +526,19 @@
       "end": "2026-12-19",
       "dateText": "2026年12月19日(土) 13:00～14:30",
       "place": "酒田市公益研修センター",
+      "price": "無料",
+      "periodEnd": "2026-12-19",
+      "periodStart": "2026-12-19"
+    },
+    {
+      "title": "おはなしわーるど クリスマスおはなし会",
+      "url": "https://sakata.mypl.net/event/00000481755/",
+      "category": "子育てイベント",
+      "shop": "",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "dateText": "2026年12月19日(土) 10：30～",
+      "place": "遊佐町立図書館",
       "price": "無料",
       "periodEnd": "2026-12-19",
       "periodStart": "2026-12-19"
