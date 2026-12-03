@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-03T04:58:55.687Z",
+  "updatedAt": "2026-12-03T11:18:43.042Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-03T04:58:55.687Z",
+      "at": "2026-12-03T11:18:43.042Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-03T04:58:55.687Z",
+      "at": "2026-12-03T11:18:43.042Z",
       "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-03T04:58:55.687Z",
-      "count": 20
+      "at": "2026-12-03T11:18:43.042Z",
+      "count": 21
     }
   },
   "cityNews": [
@@ -48,10 +48,24 @@
     },
     {
       "date": "2026-12-02",
+      "title": "令和8年12月1日から酒田駅大学線の運行経路が一部変わります",
+      "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/runrunbas/R081201daigakusen.html",
+      "category": "産業・観光",
+      "deadline": "2027-03-31"
+    },
+    {
+      "date": "2026-12-02",
       "title": "酒田市住宅リフォーム総合支援事業",
       "url": "https://www.city.sakata.lg.jp/jyutaku/jyutaku/jyutakushikin/reform.html",
       "category": "住まい・環境",
       "deadline": "2027-04-17"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "令和8年12月1日から市内循環B線の1便を2台で運行します",
+      "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/runrunbas/runrun_20261201.html",
+      "category": "産業・観光",
+      "deadline": "2027-03-01"
     },
     {
       "date": "2026-12-01",
@@ -73,13 +87,6 @@
       "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html",
       "category": "市政",
       "deadline": null
-    },
-    {
-      "date": "2026-12-01",
-      "title": "令和9年度職員採用12月募集開始",
-      "url": "https://www.city.sakata.lg.jp/shisei/shisyokuin/saiyoushiken/jinjisaiyoguide2026.html",
-      "category": "市政",
-      "deadline": "2027-05-29"
     },
     {
       "date": "2026-12-01",
@@ -290,13 +297,6 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/saiyou.html",
       "category": "防災",
       "deadline": null
-    },
-    {
-      "date": "2026-11-26",
-      "title": "はっぴいバザー開催のお知らせ",
-      "url": "https://www.city.sakata.lg.jp/kenko/syogaifukushi/baza-kaisai.html",
-      "category": "健康・福祉",
-      "deadline": "2026-12-18"
     }
   ],
   "machiiroEvents": [
@@ -492,6 +492,19 @@
       "dateText": "2026年4月11日(土), 5月9日(土), 6月13日(土), 7月11日(土), 8月1日(土), 9月12日(土), 10月10日(土), 11月14日(土), 12月…",
       "place": "遊佐町立図書館",
       "price": ""
+    },
+    {
+      "title": "光の湊・ 酒田光陵高等学校吹奏楽部・管弦楽部イブニングコンサート",
+      "url": "https://sakata.mypl.net/event/00000481763/",
+      "category": "音楽イベント、コンサート、ライブ",
+      "shop": "",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "dateText": "2026年12月12日(土) 17：30～18：00",
+      "place": "酒田駅前交流拠点施設ミライニ",
+      "price": "無料",
+      "periodEnd": "2026-12-12",
+      "periodStart": "2026-12-12"
     },
     {
       "title": "ソーシャル風車市",
