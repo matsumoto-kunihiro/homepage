@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-03T22:39:28.762Z",
+  "updatedAt": "2026-12-04T04:06:40.546Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-03T22:39:28.762Z",
+      "at": "2026-12-04T04:06:40.546Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-03T22:39:28.762Z",
+      "at": "2026-12-04T04:06:40.546Z",
       "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-03T22:39:28.762Z",
+      "at": "2026-12-04T04:06:40.546Z",
       "count": 21
     }
   },
   "cityNews": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "title": "入札・契約",
       "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukeiyaku.html",
       "category": "市政",
@@ -73,6 +73,13 @@
       "url": "https://www.city.sakata.lg.jp/bunka/kokusaikouryukyokai/awardceremony2026.html",
       "category": "文化・スポーツ",
       "deadline": "2026-12-13"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "一般ドックの追加日程",
+      "url": "https://www.city.sakata.lg.jp/kenko/kenko/kenkoshinsa/h28dockschedule.html",
+      "category": "健康・福祉",
+      "deadline": "2027-06-19"
     },
     {
       "date": "2026-12-01",
@@ -290,13 +297,6 @@
       "url": "https://www.city.sakata.lg.jp/jyutaku/jyutaku/denshi_kentiku/dennsisinnsei.html",
       "category": "住まい・環境",
       "deadline": "2026-12-22"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "酒田地区広域行政組合消防職員採用試験合格者",
-      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/saiyou.html",
-      "category": "防災",
-      "deadline": null
     }
   ],
   "machiiroEvents": [
