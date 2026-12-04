@@ -1,28 +1,49 @@
 {
-  "updatedAt": "2026-12-04T10:04:02.475Z",
+  "updatedAt": "2026-12-04T21:50:13.205Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-04T10:04:02.475Z",
+      "at": "2026-12-04T21:50:13.205Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-04T10:04:02.475Z",
+      "at": "2026-12-04T21:50:13.205Z",
       "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-04T10:04:02.475Z",
+      "at": "2026-12-04T21:50:13.205Z",
       "count": 22
     }
   },
   "cityNews": [
     {
+      "date": "2026-12-05",
+      "title": "第30回やわた百人一首かるた大会参加者募集",
+      "url": "https://www.city.sakata.lg.jp/bunka/geijyutsu/tenjievent/ychiki_r8karuta.html",
+      "category": "文化・スポーツ",
+      "deadline": "2027-01-09"
+    },
+    {
       "date": "2026-12-04",
       "title": "入札・契約",
       "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukeiyaku.html",
       "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-03",
+      "title": "酒田市内の献血日程",
+      "url": "https://www.city.sakata.lg.jp/kenko/iryo/kenketsu/kenketunittei.html",
+      "category": "健康・福祉",
+      "deadline": "2026-12-09"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "山形県の最低賃金は1,092円になりました！",
+      "url": "https://www.city.sakata.lg.jp/sangyo/roudo/roudokankei/saiteichingin.html",
+      "category": "産業・観光",
       "deadline": null
     },
     {
@@ -276,27 +297,6 @@
       "url": "https://www.city.sakata.lg.jp/bousai/R60725ooame/kennsyou.html",
       "category": "防災",
       "deadline": null
-    },
-    {
-      "date": "2026-11-27",
-      "title": "荘内銀行の名称変更に伴う市税等の口座振替や納付について",
-      "url": "https://www.city.sakata.lg.jp/kurashi/zeikin/nouzei/suito_shogin_merger.html",
-      "category": "くらし",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-27",
-      "title": "令和6年7月大雨災害の被害を受けた各種インフラの復旧状況",
-      "url": "https://www.city.sakata.lg.jp/bousai/R60725ooame/R6hukkyu.html",
-      "category": "防災",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-27",
-      "title": "応急手当『救命入門コース』を開催します。（1月19日開催）",
-      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon0119.html",
-      "category": "防災",
-      "deadline": "2027-01-19"
     }
   ],
   "machiiroEvents": [
@@ -352,58 +352,6 @@
   ],
   "myplEvents": [
     {
-      "title": "本間家の浮世絵",
-      "url": "https://sakata.mypl.net/event/00000479154/",
-      "category": "展覧会",
-      "shop": "",
-      "start": "2026-12-04",
-      "end": "2026-12-14",
-      "dateText": "2026年10月31日(土) ～ 12月14日(月) 休館日 11月無休、12月毎週火曜・水曜休館 開館時間 9：00～16：30(最終入館16：00) ※ナイトミュージアム開…",
-      "place": "本間美術館",
-      "price": "大人1,300円、学生600円、中学生以下無料",
-      "periodStart": "2026-10-31",
-      "periodEnd": "2026-12-14"
-    },
-    {
-      "title": "企画展「酒田市大火から50年―1976.10.29 忘れない 猛火の記憶と復興までの歩みー」",
-      "url": "https://sakata.mypl.net/event/00000478119/",
-      "category": "展覧会",
-      "shop": "",
-      "start": "2026-12-04",
-      "end": "2027-01-02",
-      "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
-      "place": "酒田市文化資料館光丘文庫",
-      "price": "無料",
-      "periodStart": "2026-10-03",
-      "periodEnd": "2027-02-14"
-    },
-    {
-      "title": "「死ぬことと生きること 土門拳」展 / 第45回土門拳賞受賞作品展 永橋和雄『チベットの迷宮 ポタラ宮殿』",
-      "url": "https://sakata.mypl.net/event/00000480956/",
-      "category": "写真、アート展",
-      "shop": "",
-      "start": "2026-12-04",
-      "end": "2027-01-02",
-      "dateText": "2026年10月17日(土) ～ 2027年1月17日(日) 9：00～17：00（入館は16：30まで） ※月曜休館（12月～1月） ※年末年始12月28日（月）～1月4日（…",
-      "place": "土門拳写真美術館",
-      "price": "一般900円、高校生450円、中学生以下無料",
-      "periodStart": "2026-10-17",
-      "periodEnd": "2027-01-17"
-    },
-    {
-      "title": "花嫁衣裳と押し絵の世界",
-      "url": "https://sakata.mypl.net/event/00000481785/",
-      "category": "各種ショー、展示会",
-      "shop": "",
-      "start": "2026-12-04",
-      "end": "2027-01-02",
-      "dateText": "2026年11月16日(月) ～ 2027年2月15日(月) 火曜休館（12月～2月）、年末年始12月29日（火）～2027年1月3日（日）休館 9：00～17：00（最終入館…",
-      "place": "山王くらぶ",
-      "price": "入館料 一般490円、高校生240円、小・中学生140円",
-      "periodStart": "2026-11-16",
-      "periodEnd": "2027-02-15"
-    },
-    {
       "title": "庄内浜の海岸林と海ごみ ーその現状と再生を考えるー",
       "url": "https://sakata.mypl.net/event/00000480321/",
       "category": "講演、シンポジウム",
@@ -431,6 +379,58 @@
       "shop": "和豚もちぶた 直売所",
       "start": "2026-12-05",
       "end": "2026-12-06"
+    },
+    {
+      "title": "本間家の浮世絵",
+      "url": "https://sakata.mypl.net/event/00000479154/",
+      "category": "展覧会",
+      "shop": "",
+      "start": "2026-12-05",
+      "end": "2026-12-14",
+      "dateText": "2026年10月31日(土) ～ 12月14日(月) 休館日 11月無休、12月毎週火曜・水曜休館 開館時間 9：00～16：30(最終入館16：00) ※ナイトミュージアム開…",
+      "place": "本間美術館",
+      "price": "大人1,300円、学生600円、中学生以下無料",
+      "periodStart": "2026-10-31",
+      "periodEnd": "2026-12-14"
+    },
+    {
+      "title": "企画展「酒田市大火から50年―1976.10.29 忘れない 猛火の記憶と復興までの歩みー」",
+      "url": "https://sakata.mypl.net/event/00000478119/",
+      "category": "展覧会",
+      "shop": "",
+      "start": "2026-12-05",
+      "end": "2027-01-03",
+      "dateText": "2026年10月3日(土) ～ 2027年2月14日(日) 月曜休館（祝日の場合は翌日） 9：00～16：30（最終入館16：00）",
+      "place": "酒田市文化資料館光丘文庫",
+      "price": "無料",
+      "periodStart": "2026-10-03",
+      "periodEnd": "2027-02-14"
+    },
+    {
+      "title": "「死ぬことと生きること 土門拳」展 / 第45回土門拳賞受賞作品展 永橋和雄『チベットの迷宮 ポタラ宮殿』",
+      "url": "https://sakata.mypl.net/event/00000480956/",
+      "category": "写真、アート展",
+      "shop": "",
+      "start": "2026-12-05",
+      "end": "2027-01-03",
+      "dateText": "2026年10月17日(土) ～ 2027年1月17日(日) 9：00～17：00（入館は16：30まで） ※月曜休館（12月～1月） ※年末年始12月28日（月）～1月4日（…",
+      "place": "土門拳写真美術館",
+      "price": "一般900円、高校生450円、中学生以下無料",
+      "periodStart": "2026-10-17",
+      "periodEnd": "2027-01-17"
+    },
+    {
+      "title": "花嫁衣裳と押し絵の世界",
+      "url": "https://sakata.mypl.net/event/00000481785/",
+      "category": "各種ショー、展示会",
+      "shop": "",
+      "start": "2026-12-05",
+      "end": "2027-01-03",
+      "dateText": "2026年11月16日(月) ～ 2027年2月15日(月) 火曜休館（12月～2月）、年末年始12月29日（火）～2027年1月3日（日）休館 9：00～17：00（最終入館…",
+      "place": "山王くらぶ",
+      "price": "入館料 一般490円、高校生240円、小・中学生140円",
+      "periodStart": "2026-11-16",
+      "periodEnd": "2027-02-15"
     },
     {
       "title": "眺海の森 森林教室",
