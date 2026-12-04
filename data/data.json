@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-04T04:06:40.546Z",
+  "updatedAt": "2026-12-04T10:04:02.475Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-04T04:06:40.546Z",
+      "at": "2026-12-04T10:04:02.475Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-04T04:06:40.546Z",
+      "at": "2026-12-04T10:04:02.475Z",
       "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-04T04:06:40.546Z",
-      "count": 21
+      "at": "2026-12-04T10:04:02.475Z",
+      "count": 22
     }
   },
   "cityNews": [
@@ -23,6 +23,13 @@
       "title": "入札・契約",
       "url": "https://www.city.sakata.lg.jp/shisei/nyusatsu/nyusatsukeiyaku.html",
       "category": "市政",
+      "deadline": null
+    },
+    {
+      "date": "2026-12-03",
+      "title": "所得税確定申告書等の配布終了ついて",
+      "url": "https://www.city.sakata.lg.jp/kurashi/zeikin/kojinshiminzei/zeimusinnkokuhaihu.html",
+      "category": "くらし",
       "deadline": null
     },
     {
@@ -73,6 +80,13 @@
       "url": "https://www.city.sakata.lg.jp/bunka/kokusaikouryukyokai/awardceremony2026.html",
       "category": "文化・スポーツ",
       "deadline": "2026-12-13"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "定期航路事業所の貨物受付時間が変わります",
+      "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/teikisen/teikisenoshirase/teiki0220191209.html",
+      "category": "産業・観光",
+      "deadline": "2027-01-03"
     },
     {
       "date": "2026-12-01",
@@ -283,20 +297,6 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon0119.html",
       "category": "防災",
       "deadline": "2027-01-19"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "マイナンバーカードの平日延長・休日窓口（完全予約制）",
-      "url": "https://www.city.sakata.lg.jp/kurashi/mynocard/mainacakyujitu.html",
-      "category": "くらし",
-      "deadline": null
-    },
-    {
-      "date": "2026-11-26",
-      "title": "【酒田市】建築確認等の電子申請説明会を開催します",
-      "url": "https://www.city.sakata.lg.jp/jyutaku/jyutaku/denshi_kentiku/dennsisinnsei.html",
-      "category": "住まい・環境",
-      "deadline": "2026-12-22"
     }
   ],
   "machiiroEvents": [
@@ -423,6 +423,14 @@
       "shop": "みずほ整骨院",
       "start": "2026-12-05",
       "end": "2026-12-05"
+    },
+    {
+      "title": "ポイント５倍デー",
+      "url": "https://sakata.mypl.net/shop/00000356158/news?d=3481523",
+      "category": "お店のイベント",
+      "shop": "和豚もちぶた 直売所",
+      "start": "2026-12-05",
+      "end": "2026-12-06"
     },
     {
       "title": "眺海の森 森林教室",
