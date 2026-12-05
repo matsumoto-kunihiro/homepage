@@ -1,6 +1,6 @@
 // =============================================================
 //  情報取り込みスクリプト
-//  酒田市HP・マチイロ・まいぷれ酒田 から最新情報を集めて
+//  マチイロ・まいぷれ酒田 からイベント情報を集めて
 //  data/data.json に保存します。
 //  GitHub Actions が1日数回自動で実行します（手動実行: node scripts/update.mjs）
 //  ※ Node.js 18 以上が必要（追加ライブラリは不要）
@@ -327,27 +327,18 @@ async function main() {
   const out = {
     updatedAt: new Date().toISOString(),
     sources: {},
-    cityNews: prev.cityNews || [],
     machiiroEvents: prev.machiiroEvents || [],
     myplEvents: prev.myplEvents || [],
   };
 
   // 期限の読み取り結果を前回分から再利用（記事ページへのアクセスを減らす）
   const cacheOf = (list) => new Map((list || []).filter((it) => 'deadline' in it).map((it) => [it.url, { date: it.date, deadline: it.deadline }]));
-  const cityCache = cacheOf(prev.cityNews);
   const machiiroCache = cacheOf(prev.machiiroEvents);
   const today = todayISO();
   const REPORT = /(開催|実施)(しました|されました)|行いました|終了しました|が開催されました/;
 
   const jobs = [
-    ['cityNews', '酒田市HP 新着情報', async () => {
-      const items = await getCityNews();
-      await attachDeadlines(items, cityCache, { strict: true });
-      // 期限（締切日・開催日）が過ぎたものは載せない
-      const keep = items.filter((x) => !(x.deadline && x.deadline < today));
-      items.filter((x) => !keep.includes(x)).forEach((x) => console.log(`\n  期限切れで除外: [${x.deadline}] ${x.title}`));
-      return keep.slice(0, 40);
-    }],
+    // ※「市のお知らせ」は 2026-12 からプレスリリース・広報最新号に変更（scripts/cityinfo.mjs）
     ['machiiroEvents', 'マチイロ イベント', async () => {
       const items = await getMachiiro(1, 20);
       await attachDeadlines(items, machiiroCache);
