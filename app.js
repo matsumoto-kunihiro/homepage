@@ -175,9 +175,8 @@
       DATA = await res.json();
     } catch (e) {
       console.error(e);
-      DATA = { cityNews: [], machiiroEvents: [], myplEvents: [], sources: {}, failed: true };
+      DATA = { machiiroEvents: [], myplEvents: [], sources: {}, failed: true };
     }
-    renderNews();
     renderEvents();
     if (DATA.updatedAt) {
       const d = new Date(DATA.updatedAt);
@@ -193,28 +192,71 @@
   };
 
   // =============================================================
-  //  ② 酒田市のお知らせ
+  //  ② 市のお知らせ（data/city.json：プレスリリース＝毎週月曜、広報最新号＝毎月1日）
   // =============================================================
-  let newsFilter = 'すべて';
-  function renderNews() {
-    // 期限（締切日・開催日）が過ぎたものは表示しない（取り込み後に日付が変わった場合のため）
-    const items = (DATA.cityNews || []).filter((x) => !(x.deadline && x.deadline < TODAY));
-    const cats = ['すべて', ...new Set(items.map((x) => x.category))];
-    if (!cats.includes(newsFilter)) newsFilter = 'すべて';
-    $('#newsChips').innerHTML = items.length > 0 ? cats.map((c) =>
-      `<button class="chip${c === newsFilter ? ' is-on' : ''}" data-c="${esc(c)}" aria-pressed="${c === newsFilter}">${esc(c)}</button>`).join('') : '';
-    const list = items.filter((x) => newsFilter === 'すべて' || x.category === newsFilter);
-    $('#newsList').innerHTML = staleNote('cityNews') + (list.length ? list.map((x) => {
-      const isNew = diffDays(TODAY, x.date) <= 2;
-      return `<li><a class="item" href="${esc(x.url)}" target="_blank" rel="noopener">
-        <span class="item__meta">${isNew ? '<span class="tag tag--new">NEW</span>' : ''}<time datetime="${x.date}">${mdw(x.date)}</time><span class="tag">${esc(x.category)}</span></span>
-        <span class="item__title">${esc(x.title)}</span></a></li>`;
-    }).join('') : '<li class="empty">お知らせはありません</li>');
+  let CITY = null;
+  let citySrc = store.get('citySrc') === 'kouhou' ? 'kouhou' : 'press';
+  async function loadCity() {
+    try {
+      const res = await fetch('data/city.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error(res.status);
+      CITY = await res.json();
+    } catch (e) {
+      console.error(e);
+      CITY = { failed: true, sources: {} };
+    }
+    renderCity();
   }
-  $('#newsChips').addEventListener('click', (e) => {
-    const b = e.target.closest('.chip'); if (!b) return;
-    newsFilter = b.dataset.c; renderNews();
-    $('#panel-news').scrollTo({ top: 0, behavior: 'smooth' });
+  const jpDate = (s) => s ? s.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日') : '';
+  const pdfLink = (p, cls = '') => p ? `<a class="pdflink${cls}" href="${esc(p.url)}" target="_blank" rel="noopener"><span>PDF</span>${esc(p.title)}</a>` : '';
+
+  function renderCity() {
+    $$('#citySeg .seg__btn').forEach((b) => b.classList.toggle('is-on', b.dataset.src === citySrc));
+    const box = $('#cityList');
+    if (!CITY) return;
+    const src = CITY.sources?.[citySrc] || {};
+    let html = '';
+    if (CITY.failed) html += '<p class="warn">情報を読み込めませんでした。時間をおいて再度お試しください。</p>';
+    else if (src.ok === false) html += '<p class="warn">最新情報の取り込みに失敗したため、前回取得した内容を表示しています。</p>';
+
+    if (citySrc === 'press') {
+      const P = CITY.press;
+      const items = P?.items || [];
+      html += '<p class="agri__lead">定例プレスリリース<small>原則週1回、毎週月曜日に発表（月曜が休日・祝日の場合は翌日）</small></p>';
+      html += items.length ? `<ul class="list">${items.map((x, i) => {
+        const isNew = i === 0 && diffDays(TODAY, x.date) <= 7;
+        const m = /^(.*?プレスリリース)（(.*)）(.*)$/.exec(x.title);
+        const head = m ? m[1] : x.title;
+        const topic = m ? m[2] + (m[3] ? ' ' + m[3] : '') : '';
+        return `<li><a class="item" href="${esc(x.url)}" target="_blank" rel="noopener">
+          <span class="item__meta">${isNew ? '<span class="tag tag--new">最新</span>' : ''}<time datetime="${x.date}">${mdw(x.date)} 発表</time><span class="tag">PDF${x.size ? ' ' + esc(x.size) : ''}</span></span>
+          <span class="item__title">${esc(topic || head)}</span>
+          ${topic ? `<span class="agri__tel">${esc(head)}</span>` : ''}</a></li>`;
+      }).join('')}</ul>` : '<p class="empty">プレスリリースはありません</p>';
+      html += `<p class="src">出典：<a href="${esc(P?.url || 'https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html')}" target="_blank" rel="noopener">酒田市プレスリリース（酒田市公式ウェブサイト）</a>${P?.updated ? `　${jpDate(P.updated)}更新` : ''}<br>毎週、発表日（月曜・祝日は火曜）の夕方に確認して更新します。</p>`;
+    } else {
+      const K = CITY.kouhou;
+      if (K) {
+        html += `<div class="koho">
+          ${K.cover ? `<a class="koho__cover" href="${esc(K.full?.url || K.url)}" target="_blank" rel="noopener"><img src="${esc(K.cover.url)}" alt="${esc(K.cover.alt)}" loading="lazy"></a>` : ''}
+          <div class="koho__head">
+            <p class="koho__name">酒田市広報<br>わたしの街さかた</p>
+            <p class="koho__issue">${esc(K.issue)}</p>
+            ${pdfLink(K.full, ' pdflink--main')}
+          </div>
+        </div>`;
+        html += (K.sections || []).map((s) => `<h3 class="ev-group">${esc(s.h)}</h3>
+          ${s.items.length ? `<ul class="koho__list">${s.items.map((it) => `<li>${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.t)}</a>` : esc(it.t)}</li>`).join('')}</ul>` : ''}
+          ${pdfLink(s.pdf)}`).join('');
+      } else html += '<p class="empty">広報の情報はありません</p>';
+      html += `<p class="src">出典：<a href="${esc(K?.url || 'https://www.city.sakata.lg.jp/shisei/kouho/kouhosakata/kohosaishin.html')}" target="_blank" rel="noopener">酒田市広報最新号（酒田市公式ウェブサイト）</a>${K?.updated ? `　${jpDate(K.updated)}更新` : ''}<br>毎月、発行日（1日）ごろに確認して更新します。</p>`;
+    }
+    box.innerHTML = html;
+  }
+  $('#citySeg').addEventListener('click', (e) => {
+    const b = e.target.closest('.seg__btn'); if (!b) return;
+    citySrc = b.dataset.src; store.set('citySrc', citySrc); renderCity();
+    $('#panel-news').scrollTo({ top: 0 });
   });
 
   // =============================================================
@@ -362,5 +404,6 @@
   const first = Number.isInteger(saved) && saved >= 0 && saved < 4 ? saved : 0;
   requestAnimationFrame(() => setActive(first, { smooth: false }));
   loadData();
+  loadCity();
   loadAgri();
 })();
