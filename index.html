@@ -50,9 +50,9 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 13.2l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z" class="fill"/></svg>
         <span>イベント</span>
       </button>
-      <button class="tab" role="tab" id="tab-weather" aria-controls="panel-weather" data-i="3">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M9 2.5v1.6M3.6 4.6l1.1 1.1M2.5 9h1.6M14.4 4.6l-1.1 1.1"/><path d="M8 20h10a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.6 1.2A3 3 0 0 0 8 20z"/></svg>
-        <span>天気<b class="tab__temp" id="tabTemp"></b></span>
+      <button class="tab" role="tab" id="tab-agri" aria-controls="panel-agri" data-i="3">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 13c0-4-3-6.5-7.5-6.5 0 4 3 6.5 7.5 6.5z"/><path d="M12 11c0-4 3-6.5 7.5-6.5 0 4-3 6.5-7.5 6.5z"/><path d="M6 21h12"/></svg>
+        <span>農業支援</span>
       </button>
       <i class="tabs__bar" id="tabBar" aria-hidden="true"></i>
       <div class="tabhint" aria-hidden="true"><span>押して下さい</span></div>
@@ -84,9 +84,17 @@
         </div>
       </section>
 
-      <!-- ④ 酒田の天気 -->
-      <section class="panel" role="tabpanel" id="panel-weather" aria-labelledby="tab-weather">
-        <div class="panel__inner" id="weatherBox"><p class="loading">読み込み中…</p></div>
+      <!-- ④ 農業支援情報 -->
+      <section class="panel" role="tabpanel" id="panel-agri" aria-labelledby="tab-agri">
+        <div class="panel__inner">
+          <div class="seg seg--4" id="agriSeg" role="group" aria-label="農業支援の情報元">
+            <button class="seg__btn is-on" data-src="city">酒田市</button>
+            <button class="seg__btn" data-src="pref">山形県</button>
+            <button class="seg__btn" data-src="maff">農林水産省</button>
+            <button class="seg__btn" data-src="lid">土地改良区</button>
+          </div>
+          <div id="agriList"><p class="loading">読み込み中…</p></div>
+        </div>
       </section>
     </div>
   </main>
