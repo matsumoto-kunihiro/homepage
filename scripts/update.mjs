@@ -89,6 +89,7 @@ function toISO(m, base, off = 0) {
 //   「4月1日～9月30日に申請した方は…」のような説明文の期間で、続いている事業を消さないため。
 function findDeadline(str, base, strict = false) {
   if (!str) return null;
+  str = str.normalize('NFKC');   // 全角数字「１０月９日」なども読めるように
   const found = [];
   const push = (v) => { if (v) found.push(v); };
   // ① 「〇月〇日まで」「〇月〇日（金）午後5時まで」「〇月〇日締切」
@@ -382,4 +383,8 @@ async function main() {
   if (okCount === 0) process.exitCode = 1;
 }
 
-main();
+// 農業支援情報（scripts/agri.mjs）からも共通の部品を使えるようにする
+export { fetchText, decode, text, pad, iso, todayJST, todayISO, addDaysISO, findDeadline, pageBody, sleep };
+
+// このファイルを直接実行したときだけ取り込みを行う
+if (process.argv[1] && fileURLToPath(import.meta.url) === (await import('node:path')).resolve(process.argv[1])) main();
