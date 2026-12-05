@@ -67,9 +67,11 @@
       <!-- ② 酒田市のお知らせ -->
       <section class="panel" role="tabpanel" id="panel-news" aria-labelledby="tab-news">
         <div class="panel__inner">
-          <div class="chips" id="newsChips" role="group" aria-label="分野で絞り込み"></div>
-          <ul class="list" id="newsList"><li class="loading">読み込み中…</li></ul>
-          <p class="src">出典：<a href="https://www.city.sakata.lg.jp/allNewsList.html" target="_blank" rel="noopener">酒田市公式ウェブサイト 新着一覧</a></p>
+          <div class="seg" id="citySeg" role="group" aria-label="市のお知らせの種類">
+            <button class="seg__btn is-on" data-src="press">酒田市プレスリリース<small>毎週月曜 発表</small></button>
+            <button class="seg__btn" data-src="kouhou">酒田市広報最新号<small>毎月1日 発行</small></button>
+          </div>
+          <div id="cityList"><p class="loading">読み込み中…</p></div>
         </div>
       </section>
 
