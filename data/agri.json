@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-05T23:04:53.259Z",
+  "updatedAt": "2026-12-05T23:01:35.824Z",
   "sources": {
     "city": {
       "ok": true,
-      "at": "2026-12-05T23:04:53.259Z",
+      "at": "2026-12-05T23:01:35.824Z",
       "count": 15,
       "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html"
     },
     "pref": {
       "ok": true,
-      "at": "2026-12-05T23:04:53.259Z",
+      "at": "2026-12-05T23:01:35.824Z",
       "count": 13,
       "url": "https://www.pref.yamagata.jp/sangyo/nourinsuisangyou/nogyo/shien/index.html"
     },
     "maff": {
       "ok": true,
-      "at": "2026-12-05T23:04:53.259Z",
+      "at": "2026-12-05T23:01:35.824Z",
       "count": 4,
       "url": "https://www.maff.go.jp/j/supply/hozyo/index.html"
     },
     "lid": {
       "ok": true,
-      "at": "2026-12-05T23:04:53.259Z",
+      "at": "2026-12-05T23:01:35.824Z",
       "count": 7,
       "url": "http://www.o-machikou.jp/"
     }
