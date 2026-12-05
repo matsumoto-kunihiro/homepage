@@ -475,6 +475,10 @@ svg { display: block; }
 .motto__h { margin: 0; padding: 6px; text-align: center; font-family: var(--font-head); font-size: 16px; font-weight: 700; letter-spacing: .2em; color: #fff; background: var(--accent); }
 .motto__text { margin: 14px 14px 0; font-family: var(--font-head); font-size: clamp(17px, 5vw, 21px); font-weight: 900; line-height: 1.6; color: var(--accent); white-space: pre-line; text-align: center; }
 .motto__sub { margin: 8px 14px 14px; text-align: center; font-size: 14px; font-weight: 700; color: var(--ink); }
+/* 趣味 */
+.hobby { display: grid; grid-template-columns: auto 1fr; column-gap: 0; margin: 16px 0 0; font-size: 16px; font-weight: 700; line-height: 1.7; color: var(--ink); }
+.hobby dt { grid-column: 1; grid-row: 1 / span 9; }
+.hobby dd { grid-column: 2; margin: 0; }
 .contact { margin-top: 18px; display: grid; gap: 8px; }
 .contact a, .contact p {
   display: flex; align-items: center; gap: 10px;
