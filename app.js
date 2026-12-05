@@ -55,6 +55,9 @@
     if (C.motto && C.motto.text) {
       more.push(`<section class="pf motto"><h3 class="motto__h">座右の銘</h3><p class="motto__text">「${esc(C.motto.text)}」</p>${C.motto.sub ? `<p class="motto__sub">${esc(C.motto.sub)}</p>` : ''}</section>`);
     }
+    if ((C.hobby || []).length) {
+      more.push(`<dl class="hobby"><dt>趣味：</dt>${C.hobby.map((h) => `<dd>${esc(h)}</dd>`).join('')}</dl>`);
+    }
     if ((C.career || []).length) {
       more.push(`<section class="pf"><h3 class="pf__h">略歴</h3>${C.career.map((g) =>
         `<div class="pf__group"><p class="pf__head">${esc(g.head)}</p>${(g.lines || []).length ? `<ul class="pf__list">${g.lines.map(line).join('')}</ul>` : ''}</div>`).join('')}</section>`);
