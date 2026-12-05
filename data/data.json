@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-04T21:50:13.205Z",
+  "updatedAt": "2026-12-05T03:50:08.113Z",
   "sources": {
     "cityNews": {
       "ok": true,
-      "at": "2026-12-04T21:50:13.205Z",
+      "at": "2026-12-05T03:50:08.113Z",
       "count": 40
     },
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-04T21:50:13.205Z",
-      "count": 7
+      "at": "2026-12-05T03:50:08.113Z",
+      "count": 6
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-04T21:50:13.205Z",
+      "at": "2026-12-05T03:50:08.113Z",
       "count": 22
     }
   },
@@ -341,13 +341,6 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon1219.html",
       "genre": "イベント",
       "deadline": "2026-12-19"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "休日結婚相談会を12月13日に開催します",
-      "url": "https://www.city.sakata.lg.jp/kurashi/kekkon/soudankai.html",
-      "genre": "イベント",
-      "deadline": "2026-12-13"
     }
   ],
   "myplEvents": [
