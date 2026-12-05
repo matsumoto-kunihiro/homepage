@@ -2,6 +2,7 @@
 #  情報の自動更新 ＆ ホームページの公開
 #  ・日本時間 6:00 / 12:00 / 18:00 ごろ、酒田市HP・マチイロ・まいぷれ酒田 の
 #    情報を取り込んでページを更新します（GitHubの混雑で数十分遅れることがあります）
+#  ・毎月1日・15日の 9:00 ごろ、農業支援情報（酒田市・山形県・農林水産省・土地改良区）を取り込みます
 #  ・config.js や写真を書き換えたときも、自動でページに反映されます
 # =============================================================
 name: 情報の自動更新と公開
@@ -11,6 +12,7 @@ on:
     - cron: '0 21 * * *'   # 日本時間 6:00
     - cron: '0 3 * * *'    # 日本時間 12:00
     - cron: '0 9 * * *'    # 日本時間 18:00
+    - cron: '0 0 1,15 * *' # 日本時間 毎月1日・15日 9:00（農業支援情報）
   push:
     branches: [main]
   workflow_dispatch:        # 「Run workflow」ボタンで手動実行もできます
@@ -40,12 +42,17 @@ jobs:
         continue-on-error: true   # 取り込みに失敗しても前回の情報でページは公開する
         run: node scripts/update.mjs
 
+      - name: 農業支援情報を取り込む（毎月1日・15日／手動実行／初回）
+        if: github.event.schedule == '0 0 1,15 * *' || github.event_name == 'workflow_dispatch' || hashFiles('data/agri.json') == ''
+        continue-on-error: true
+        run: node scripts/agri.mjs
+
       - name: 取り込んだ情報を保存する
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/data.json
+          git add data/data.json data/agri.json
           if git diff --cached --quiet; then
             echo "変更なし"
           else
