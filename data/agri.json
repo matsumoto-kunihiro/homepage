@@ -1,0 +1,377 @@
+{
+  "updatedAt": "2026-12-05T23:01:35.824Z",
+  "sources": {
+    "city": {
+      "ok": true,
+      "at": "2026-12-05T23:01:35.824Z",
+      "count": 15,
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html"
+    },
+    "pref": {
+      "ok": true,
+      "at": "2026-12-05T23:01:35.824Z",
+      "count": 13,
+      "url": "https://www.pref.yamagata.jp/sangyo/nourinsuisangyou/nogyo/shien/index.html"
+    },
+    "maff": {
+      "ok": true,
+      "at": "2026-12-05T23:01:35.824Z",
+      "count": 4,
+      "url": "https://www.maff.go.jp/j/supply/hozyo/index.html"
+    },
+    "lid": {
+      "ok": true,
+      "at": "2026-12-05T23:01:35.824Z",
+      "count": 7,
+      "url": "http://www.o-machikou.jp/"
+    }
+  },
+  "city": [
+    {
+      "title": "新規就農者育成総合対策事業（経営発展支援事業）",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html",
+      "group": "新規就農",
+      "summary": "次世代の農業を担う農業者となることを志向するものに対し、就農後の経営発展のために必要な機械・施設の導入等の取り組みを支援します。",
+      "contact": "酒田市農政課 担い手支援係（電話：0234－26－5766）",
+      "updated": "2026-11-24"
+    },
+    {
+      "title": "新規就農者育成総合対策事業（経営開始資金）",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html",
+      "group": "新規就農",
+      "summary": "次世代の農業を担う農業者となることを志向するものに対し、就農直後の経営確立に資する経営開始資金を交付します。",
+      "contact": "酒田市農政課 担い手支援係（電話：0234－26－5766）",
+      "updated": "2026-11-24"
+    },
+    {
+      "title": "異常気象対応資材施用事業費補助金",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html",
+      "group": "土づくり",
+      "summary": "異常気象下においても健苗育成を推進するため、基本となる土づくりを支援します。",
+      "contact": "酒田市農政課 生産振興係（電話：0234－26－5752）",
+      "updated": "2026-11-24"
+    },
+    {
+      "title": "リモートセンシング・土壌分析活用事業費補助金",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html",
+      "group": "スマート農業",
+      "summary": "ほ場に係るリモートセンシングの活用、土壌分析を支援し、スマート農業の推進を図ります。",
+      "contact": "酒田市農政課 生産振興係（電話：0234－26－5752）",
+      "updated": "2026-11-24"
+    },
+    {
+      "title": "食育交流活動サポーター助成金",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html",
+      "group": "食育・地産地消",
+      "summary": "認可保育所、認定こども園及び小中学校で食育交流活動に取り組む個人や民間団体を支援します。",
+      "contact": "酒田市農政課 総合農政係（電話：0234ー26ー5792）",
+      "updated": "2026-11-24"
+    },
+    {
+      "title": "有害鳥獣被害対策推進事業費補助金",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html",
+      "group": "鳥獣被害対策",
+      "summary": "野生鳥獣による農作物被害を防止するため、農地への電気柵等の導入費用に対し支援します。",
+      "contact": "酒田市農政課 生産振興係（電話：0234-26-5752）",
+      "updated": "2026-11-24"
+    },
+    {
+      "title": "地域農業構造転換支援事業の追加要望調査について",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/kouzoutenkan_nouchi.html",
+      "group": "お知らせ",
+      "summary": "地域農業構造転換支援事業の追加要望調査の実施について",
+      "updated": "2026-08-19",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "令和6年7月25日の大雨災害に関する農業支援情報",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/R60725_nogyo_shien/index.html",
+      "group": "お知らせ",
+      "summary": "(受付は終了しました)被災した農地・農業用施設の復旧に対する支援について",
+      "updated": null,
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "水田活用の直接支払交付金における5年水張りルールの変更について",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/nosei035nennmizuhari.html",
+      "group": "お知らせ",
+      "summary": "(重要)水田活用の直接支払交付金における5年水張りルールが変更となっています",
+      "updated": "2025-07-10",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "農地への野生鳥獣被害防止のための取組を支援します",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/dennkisaku.html",
+      "group": "お知らせ",
+      "summary": "野生鳥獣による農作物被害を防止するため、農地への電気柵設置等の導入費用に対し支援します。",
+      "updated": "2026-04-17",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "食育交流活動の取り組みに補助します",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/shohi_hanrokakudai/nosei022023031614181.html",
+      "group": "お知らせ",
+      "summary": "酒田市食育交流活動サポーター助成金",
+      "updated": "2026-05-08",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "環境に配慮した農業経営に支援をします（環境保全型農業直接支払交付金）",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/kantyoku.html",
+      "group": "お知らせ",
+      "summary": "化学肥料・化学合成農薬を原則5割以上低減する取組と合わせて行う、地球温暖化防止や生物多様性保全等に効果の高い営農活動を支援します。",
+      "updated": "2026-04-27",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "土壌診断とリモートセンシングの活用に対して支援します",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/smartnogyo.html",
+      "group": "お知らせ",
+      "summary": "酒田市でのスマート農業の推進を図るために、リモートセンシングと土壌分析を支援します。",
+      "updated": "2025-05-01",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "令和9年産主食用米の土づくりを支援します（異常気象対応資材施用事業のお知らせ）",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/tsuchidukurishien.html",
+      "group": "お知らせ",
+      "summary": "異常気象対応資材施用事業について",
+      "updated": "2026-09-02",
+      "deadline": "2027-01-08",
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "農業者向けの環境負担軽減栽培技術の研修会を実施します！",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/nosei052024071114083.html",
+      "group": "お知らせ",
+      "summary": "農業者向けの環境負担軽減栽培技術の研修会を実施します!",
+      "updated": "2026-10-14",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    }
+  ],
+  "pref": [
+    {
+      "title": "産地生産基盤パワーアップ事業について",
+      "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/sogo/sanchi-powerup.html",
+      "group": "経営支援",
+      "summary": "「産地生産基盤パワーアップ事業」は、水田・畑作・野菜・果樹等の産地が、地域の営農戦略として定めた「産地パワーアップ計画」に基づき、意欲のある農業者等が高収益な作物・栽培体系への…",
+      "updated": "2026-09-01",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "強い農業づくり総合支援交付金の事業について",
+      "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/shien/tsuyoinougyou/tsuyonou.html",
+      "group": "経営支援",
+      "summary": "産地の収益力強化と持続的な発展のため、強い農業づくりに必要な産地基幹施設の整備等を支援します。",
+      "updated": "2026-03-25",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "環境保全型農業直接支払交付金について",
+      "url": "https://www.pref.yamagata.jp/140003/kankyohozen/kanchoku.html",
+      "group": "経営支援",
+      "summary": "化学肥料、化学合成農薬を県の慣行レベルから原則ほ場5割以上低減する取組みと合わせて行う、地球温暖化防止や生物多様性保全に効果が高い営農活動に取り組む農業者団体等に対して支援します。",
+      "updated": "2024-05-28",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "みどりの食料システム戦略緊急対策交付金について",
+      "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/shien/midorinoshokuryou/midorinoshokuryou.html",
+      "group": "経営支援",
+      "summary": "過年度に実施した事業の概要について、みどりの食料システム戦略緊急対策交付金実施要綱に基づき、以下のとおり公表します。",
+      "updated": "2024-07-30",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "【市場に出荷した野菜・花きのセーフティーネット】価格安定対策事業",
+      "url": "https://www.pref.yamagata.jp/140032/kakaku.html",
+      "group": "経営支援",
+      "summary": "青果物価格安定制度について",
+      "updated": "2026-04-10",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "青色申告研修会・個別相談会の開催について",
+      "url": "https://www.pref.yamagata.jp/140001/dantai/aoshin-hp2023.html",
+      "group": "経営支援",
+      "summary": "農業経営における青色申告の導入は、自己の経営を把握し、それを経営改善に生かすことができます。また、青色申告は様々なリスクから農業者の収入全体をカバーする画期的なセーフティネット…",
+      "updated": "2025-12-19",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "【参加受付中！】農業における外国人材受入セミナーを開催します",
+      "url": "https://www.pref.yamagata.jp/140034/20251215gaikokuzinnsemina-.html",
+      "group": "経営支援",
+      "summary": "【参加受付中!】農業における外国人材受入セミナーを開催します",
+      "updated": "2025-12-19",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "農業経営力向上研修会の開催について",
+      "url": "https://www.pref.yamagata.jp/337043/nosei/20260206.html",
+      "group": "経営支援",
+      "summary": "農業経営力向上研修会を開催します",
+      "updated": "2026-11-12",
+      "deadline": "2026-12-11",
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "令和8年度補助金等の逆引き事典について",
+      "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/keikakukaigiyosan/gyakubiki/r8gyakubikihojyokin.html",
+      "group": "経営支援",
+      "summary": "山形県農林水産部が所管する補助事業・制度資金の事業について、利用対象者及び利用目的毎に一覧表にまとめています。",
+      "updated": "2026-07-09",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "令和8年度研修一覧",
+      "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/keikakukaigiyosan/gyakubiki/r8gyakubikikennsyu.html",
+      "group": "経営支援",
+      "summary": "令和8年度に農林水産部で実施予定の研修について、目的別に掲載しております。",
+      "updated": "2026-07-09",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "新基本計画実装・農業構造転換支援事業について",
+      "url": "https://www.pref.yamagata.jp/140001/saihenshinjigyou.html",
+      "group": "経営支援",
+      "summary": "地域農業を支える老朽化した共同利用施設の再編集約・合理化に向けた取組みを促進するため、必要な施設の整備等を支援します。",
+      "updated": "2026-09-03",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "農山漁村振興交付金（地域資源活用価値創出対策）のうち創出支援型、産業支援型、農泊推進型について",
+      "url": "https://www.pref.yamagata.jp/140031/nosangyosonshinkokohukin/top.html",
+      "group": "6次産業",
+      "summary": "農林水産物や農林水産業に関わる多様な地域資源を活用し、農山漁村における所得の向上と雇用機会の確保を図る取組みを支援します。支援にあたり、事業実施主体からの事前相談を受け付けます。",
+      "updated": "2026-07-31",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "令和8年度山形県農林水産業デジタル活用支援事業費補助金",
+      "url": "https://www.pref.yamagata.jp/140031/shokubiji/dezitaru01.html",
+      "group": "6次産業",
+      "summary": "本県では、農林水産漁業者等のECモール出店に向けた取組みを支援します。",
+      "updated": "2026-07-14",
+      "deadline": "2027-03-05",
+      "checkedAt": "2026-12-06"
+    }
+  ],
+  "maff": [
+    {
+      "title": "令和8年度官民連携新技術研究開発事業の公募について（第2回）",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousin/261125_121-1.html",
+      "updated": "2026-11-25",
+      "deadline": "2026-12-16",
+      "deadlineText": "",
+      "group": "国の補助事業（公募）"
+    },
+    {
+      "title": "令和8年度（令和7年度補正）畑作物産地生産体制確立・強化緊急対策事業のうちかんしょ生産性向上支援事業（でん粉原料用かんしょ産地対策事業）の4次公募について",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261130_190-2.html",
+      "updated": "2026-11-30",
+      "deadline": "2026-12-18",
+      "deadlineText": "",
+      "group": "国の補助事業（公募）"
+    },
+    {
+      "title": "令和8年度（令和7年度補正）畑作物産地生産体制確立・強化緊急対策事業のうちさとうきび生産性向上緊急支援事業の4次公募について",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261130_190-1.html",
+      "updated": "2026-11-30",
+      "deadline": "2026-12-18",
+      "deadlineText": "",
+      "group": "国の補助事業（公募）"
+    },
+    {
+      "title": "令和8年度麦類供給円滑化事業（令和7年度補正予算）に係る公募について",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261125_130-1.html",
+      "updated": "2026-11-25",
+      "deadline": "2026-12-18",
+      "deadlineText": "",
+      "group": "国の補助事業（公募）"
+    }
+  ],
+  "lid": [
+    {
+      "title": "広報 大町溝 第169号",
+      "url": "http://www.o-machikou.jp/kouhou/pdf/kouhou_169.pdf",
+      "summary": "令和8年07月01日発行 第169号（PDF）",
+      "updated": "2026-07-01",
+      "group": "大町溝土地改良区（水土里ネット大町溝）",
+      "contact": "大町溝土地改良区 電話 0234-52-2350"
+    },
+    {
+      "title": "用水状況（随時更新）",
+      "url": "http://www.o-machikou.jp/suii/syuryou.html",
+      "summary": "今年度の用水期間は終了しました。 ご協力ありがとうございました。",
+      "group": "大町溝土地改良区（水土里ネット大町溝）",
+      "contact": "大町溝土地改良区 電話 0234-52-2350"
+    },
+    {
+      "title": "届け出・申請様式",
+      "url": "http://www.o-machikou.jp/sinsei/index.htm",
+      "summary": "◆資格得喪通知書(両面印刷)・◆住所変更届出書・◆農地転用等の通知・土地改良施設他目的使用申請書 など",
+      "group": "大町溝土地改良区（水土里ネット大町溝）",
+      "contact": "大町溝土地改良区 電話 0234-52-2350"
+    },
+    {
+      "title": "防災重点ため池マップの公表について",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/tochikairyo/norin022021032315.html",
+      "group": "酒田市（土地改良）",
+      "contact": "酒田市農林水産部 農村整備課",
+      "summary": "緊急時等の迅速な状況把握や避難行動につなげる基礎的な情報として、酒田市内の「防災重点ため池」の名称、位置、緊急連絡先を掲載したため池マップを公表します。",
+      "updated": "2021-03-29",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "防災重点ため池ハザードマップについて",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/tochikairyo/norin022023105708.html",
+      "group": "酒田市（土地改良）",
+      "contact": "酒田市農林水産部 農村整備課",
+      "summary": "万が一ため池が決壊したときの備えとして、ハザードマップを作成しました。このハザードマップには、浸水想定区域、浸水の深さ、水の到達時間、避難場所、避難経路を示しています。浸水被害…",
+      "updated": "2021-03-29",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "日本型直接支払制度について",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/tochikairyo/nihongata-shiharai.html",
+      "group": "酒田市（土地改良）",
+      "contact": "酒田市農林水産部 農村整備課",
+      "summary": "農山漁村は、食料の生産だけでなく、国土・自然環境の保全などの多面的機能を発揮しており、都市住民を含む様々な人に多様な恩恵をもたらしています。近年、農村地域の高齢化、人口減少等に…",
+      "updated": "2021-12-07",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "title": "中山間地域等直接支払制度",
+      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/tochikairyo/cyuusankan_seido.html",
+      "group": "酒田市（土地改良）",
+      "contact": "酒田市農林水産部 農村整備課",
+      "summary": "中山間地域は、国土の保全機能や水源の水質維持と保水機能等、生活基盤を守る大切な役割を果たしています。しかしながら、中山間地域は傾斜地が多く、担い手の高齢化・減少等により耕作放棄…",
+      "updated": "2025-08-25",
+      "deadline": null,
+      "checkedAt": "2026-12-06"
+    }
+  ]
+}
