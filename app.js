@@ -66,8 +66,8 @@
 
     const ct = C.contact || {};
     const rows = [];
-    if (C.facebookPageUrl) rows.push(`<a href="${esc(C.facebookPageUrl)}" target="_blank" rel="noopener"><span>Facebook</span>活動報告を見る</a>`);
-    if (ct.instagram) rows.push(`<a href="${esc(ct.instagram)}" target="_blank" rel="noopener"><span>Instagram</span>写真で見る活動</a>`);
+    if (C.facebookPageUrl) rows.push(`<a href="${esc(C.facebookPageUrl)}"><span>Facebook</span>活動報告を見る</a>`);
+    if (ct.instagram) rows.push(`<a href="${esc(ct.instagram)}"><span>Instagram</span>写真で見る活動</a>`);
     if (ct.tel) rows.push(`<a href="tel:${esc(ct.tel.replace(/[^\d+]/g, ''))}"><span>電話</span>${esc(ct.tel)}</a>`);
     if (ct.email) rows.push(`<a href="mailto:${esc(ct.email)}"><span>メール</span>${esc(ct.email)}</a>`);
     if (ct.office) rows.push(`<p><span>事務所</span>${esc(ct.office)}</p>`);
@@ -147,7 +147,7 @@
       box.innerHTML = `
         <div class="fb__bar">
           <span>最新の活動をFacebookから<br><small>表示されない時はボタンからどうぞ</small></span>
-          <a class="fb__btn" href="${esc(url)}" target="_blank" rel="noopener">${FB_ICON}Facebookで見る</a>
+          <a class="fb__btn" href="${esc(url)}">${FB_ICON}Facebookで見る</a>
         </div>
         <div class="fb__frame"></div>`;
     }
@@ -208,7 +208,7 @@
     renderCity();
   }
   const jpDate = (s) => s ? s.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日') : '';
-  const pdfLink = (p, cls = '') => p ? `<a class="pdflink${cls}" href="${esc(p.url)}" target="_blank" rel="noopener"><span>PDF</span>${esc(p.title)}</a>` : '';
+  const pdfLink = (p, cls = '') => p ? `<a class="pdflink${cls}" href="${esc(p.url)}"><span>PDF</span>${esc(p.title)}</a>` : '';
 
   function renderCity() {
     $$('#citySeg .seg__btn').forEach((b) => b.classList.toggle('is-on', b.dataset.src === citySrc));
@@ -228,17 +228,17 @@
         const m = /^(.*?プレスリリース)（(.*)）(.*)$/.exec(x.title);
         const head = m ? m[1] : x.title;
         const topic = m ? m[2] + (m[3] ? ' ' + m[3] : '') : '';
-        return `<li><a class="item" href="${esc(x.url)}" target="_blank" rel="noopener">
+        return `<li><a class="item" href="${esc(x.url)}">
           <span class="item__meta">${isNew ? '<span class="tag tag--new">最新</span>' : ''}<time datetime="${x.date}">${mdw(x.date)} 発表</time><span class="tag">PDF${x.size ? ' ' + esc(x.size) : ''}</span></span>
           <span class="item__title">${esc(topic || head)}</span>
           ${topic ? `<span class="agri__tel">${esc(head)}</span>` : ''}</a></li>`;
       }).join('')}</ul>` : '<p class="empty">プレスリリースはありません</p>';
-      html += `<p class="src">出典：<a href="${esc(P?.url || 'https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html')}" target="_blank" rel="noopener">酒田市プレスリリース（酒田市公式ウェブサイト）</a>${P?.updated ? `　${jpDate(P.updated)}更新` : ''}<br>毎週、発表日（月曜・祝日は火曜）の夕方に確認して更新します。</p>`;
+      html += `<p class="src">出典：<a href="${esc(P?.url || 'https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html')}">酒田市プレスリリース（酒田市公式ウェブサイト）</a>${P?.updated ? `　${jpDate(P.updated)}更新` : ''}<br>毎週、発表日（月曜・祝日は火曜）の夕方に確認して更新します。</p>`;
     } else {
       const K = CITY.kouhou;
       if (K) {
         html += `<div class="koho">
-          ${K.cover ? `<a class="koho__cover" href="${esc(K.full?.url || K.url)}" target="_blank" rel="noopener"><img src="${esc(K.cover.url)}" alt="${esc(K.cover.alt)}" loading="lazy"></a>` : ''}
+          ${K.cover ? `<a class="koho__cover" href="${esc(K.full?.url || K.url)}"><img src="${esc(K.cover.url)}" alt="${esc(K.cover.alt)}" loading="lazy"></a>` : ''}
           <div class="koho__head">
             <p class="koho__name">酒田市広報<br>わたしの街さかた</p>
             <p class="koho__issue">${esc(K.issue)}</p>
@@ -246,10 +246,10 @@
           </div>
         </div>`;
         html += (K.sections || []).map((s) => `<h3 class="ev-group">${esc(s.h)}</h3>
-          ${s.items.length ? `<ul class="koho__list">${s.items.map((it) => `<li>${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.t)}</a>` : esc(it.t)}</li>`).join('')}</ul>` : ''}
+          ${s.items.length ? `<ul class="koho__list">${s.items.map((it) => `<li>${it.url ? `<a href="${esc(it.url)}">${esc(it.t)}</a>` : esc(it.t)}</li>`).join('')}</ul>` : ''}
           ${pdfLink(s.pdf)}`).join('');
       } else html += '<p class="empty">広報の情報はありません</p>';
-      html += `<p class="src">出典：<a href="${esc(K?.url || 'https://www.city.sakata.lg.jp/shisei/kouho/kouhosakata/kohosaishin.html')}" target="_blank" rel="noopener">酒田市広報最新号（酒田市公式ウェブサイト）</a>${K?.updated ? `　${jpDate(K.updated)}更新` : ''}<br>毎月、発行日（1日）ごろに確認して更新します。</p>`;
+      html += `<p class="src">出典：<a href="${esc(K?.url || 'https://www.city.sakata.lg.jp/shisei/kouho/kouhosakata/kohosaishin.html')}">酒田市広報最新号（酒田市公式ウェブサイト）</a>${K?.updated ? `　${jpDate(K.updated)}更新` : ''}<br>毎月、発行日（1日）ごろに確認して更新します。</p>`;
     }
     box.innerHTML = html;
   }
@@ -283,11 +283,11 @@
       const items = (DATA.machiiroEvents || []).filter((x) => !(x.deadline && x.deadline < TODAY));
       box.innerHTML = staleNote('machiiroEvents') + (items.length ? `<ul class="list">${items.map((x) => {
         const isNew = diffDays(TODAY, x.date) <= 3;
-        return `<li><a class="item" href="${esc(x.url)}" target="_blank" rel="noopener">
+        return `<li><a class="item" href="${esc(x.url)}">
           <span class="item__meta">${isNew ? '<span class="tag tag--new">NEW</span>' : ''}<time datetime="${x.date}">${mdw(x.date)} 掲載</time></span>
           <span class="item__title">${esc(x.title)}</span></a></li>`;
       }).join('')}</ul>` : '<p class="empty">情報はありません</p>') +
-        '<p class="src">出典：<a href="https://machiiro.town/lp/yamagata_sakata" target="_blank" rel="noopener">マチイロ「私の街さかた」</a>（酒田市の発信情報）</p>';
+        '<p class="src">出典：<a href="https://machiiro.town/lp/yamagata_sakata">マチイロ「私の街さかた」</a>（酒田市の発信情報）</p>';
       return;
     }
 
@@ -304,7 +304,7 @@
     }
     const card = (ev) => {
       const sub = [ev.place && `📍${ev.place}`, ev.shop && !ev.place && `🏪${ev.shop}`, ev.price && `💴${ev.price}`].filter(Boolean).join('　');
-      return `<li><a class="item ev" href="${esc(ev.url)}" target="_blank" rel="noopener">
+      return `<li><a class="item ev" href="${esc(ev.url)}">
         ${dateBadge(ev)}
         <span class="ev__body">
           <span class="item__meta"><span class="tag${ev.shop ? ' tag--shop' : ''}">${esc(ev.category || 'イベント')}</span></span>
@@ -315,7 +315,7 @@
     box.innerHTML = staleNote('myplEvents') + (items.length ? groups.filter(([, l]) => l.length).map(([h, l]) =>
       `<h3 class="ev-group">${h}${h === '今週末' ? `<small>${mdw(sat)}〜${mdw(sun)}</small>` : ''}</h3><ul class="list">${l.map(card).join('')}</ul>`).join('')
       : '<p class="empty">予定されているイベントはありません</p>') +
-      '<p class="src">出典：<a href="https://sakata.mypl.net/event/" target="_blank" rel="noopener">まいぷれ［酒田］イベントカレンダー</a></p>';
+      '<p class="src">出典：<a href="https://sakata.mypl.net/event/">まいぷれ［酒田］イベントカレンダー</a></p>';
   }
   $('#panel-event .seg').addEventListener('click', (e) => {
     const b = e.target.closest('.seg__btn'); if (!b) return;
@@ -373,7 +373,7 @@
       const dl = x.deadline
         ? `<span class="tag tag--dl${left <= 14 ? ' is-soon' : ''}">締切 ${mdw(x.deadline)}${left <= 14 ? `（あと${left}日）` : ''}</span>` : '';
       const up = x.updated ? `<time datetime="${x.updated}">${x.updated.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')} 更新</time>` : '';
-      return `<li><a class="item agri" href="${esc(x.url)}" target="_blank" rel="noopener">
+      return `<li><a class="item agri" href="${esc(x.url)}">
         ${dl || up ? `<span class="item__meta">${dl}${up}</span>` : ''}
         <span class="item__title">${esc(x.title)}</span>
         ${x.summary ? `<span class="agri__sum">${esc(x.summary)}</span>` : ''}
@@ -387,7 +387,7 @@
       (items.length ? [...groups].map(([g, l]) =>
         `<h3 class="ev-group">${esc(g)}</h3><ul class="list">${l.map(card).join('')}</ul>`).join('')
         : '<p class="empty">現在、掲載できる情報はありません</p>') +
-      `<p class="src">出典：${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(s.name)}の公式ページ</a>` : esc(s.name)}ほか（各項目のリンク先が原文です）<br>毎月1日・15日に更新${at ? `（前回 ${at}）` : ''}。詳しくは必ずリンク先の原文・問い合わせ先でご確認ください。</p>`;
+      `<p class="src">出典：${src.url ? `<a href="${esc(src.url)}">${esc(s.name)}の公式ページ</a>` : esc(s.name)}ほか（各項目のリンク先が原文です）<br>毎月1日・15日に更新${at ? `（前回 ${at}）` : ''}。詳しくは必ずリンク先の原文・問い合わせ先でご確認ください。</p>`;
   }
   $('#agriSeg').addEventListener('click', (e) => {
     const b = e.target.closest('.seg__btn'); if (!b) return;
@@ -403,7 +403,33 @@
   const saved = Number(store.get('tab'));
   const first = Number.isInteger(saved) && saved >= 0 && saved < 4 ? saved : 0;
   requestAnimationFrame(() => setActive(first, { smooth: false }));
-  loadData();
-  loadCity();
-  loadAgri();
+
+  // ---- リンク先から「戻る」で帰ってきたとき、見ていた位置に戻す ----
+  //  （リンクは同じ画面で開くので、戻る矢印でこのページに戻れます）
+  const POS_KEY = 'returnPos';
+  const savePos = () => {
+    try {
+      const p = $$('.panel')[current];
+      sessionStorage.setItem(POS_KEY, JSON.stringify({ y: window.scrollY, tab: current, ps: p ? p.scrollTop : 0 }));
+    } catch {}
+  };
+  window.addEventListener('pagehide', savePos);
+  document.addEventListener('click', (e) => { if (e.target.closest('a[href]')) savePos(); }, true);
+  let backPos = null;
+  try {
+    const nav = performance.getEntriesByType?.('navigation')?.[0];
+    if (nav && nav.type === 'back_forward') backPos = JSON.parse(sessionStorage.getItem(POS_KEY) || 'null');
+  } catch {}
+  const restorePos = () => {
+    if (!backPos) return;
+    const { y, tab, ps } = backPos;
+    setActive(tab, { smooth: false });
+    const p = $$('.panel')[tab];
+    if (p) p.scrollTop = ps;
+    window.scrollTo(0, y);
+  };
+
+  Promise.allSettled([loadData(), loadCity(), loadAgri()]).then(() => requestAnimationFrame(restorePos));
+  // ブラウザがページをそのまま保存していた場合（すぐ戻ったとき）は位置もそのまま
+  window.addEventListener('pageshow', (e) => { if (e.persisted) backPos = null; });
 })();
