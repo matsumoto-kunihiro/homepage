@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-06T21:45:29.528Z",
+  "updatedAt": "2026-12-07T03:55:17.583Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-06T21:45:29.528Z",
-      "count": 6
+      "at": "2026-12-07T03:55:17.583Z",
+      "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-06T21:45:29.528Z",
-      "count": 15
+      "at": "2026-12-07T03:55:17.583Z",
+      "count": 16
     }
   },
   "machiiroEvents": [
@@ -54,6 +54,13 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon1219.html",
       "genre": "イベント",
       "deadline": "2026-12-19"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "休日結婚相談会を12月13日に開催します",
+      "url": "https://www.city.sakata.lg.jp/kurashi/kekkon/soudankai.html",
+      "genre": "イベント",
+      "deadline": "2026-12-13"
     }
   ],
   "myplEvents": [
@@ -164,6 +171,19 @@
       "price": "入場無料",
       "periodEnd": "2026-12-13",
       "periodStart": "2026-12-13"
+    },
+    {
+      "title": "はっぴいバザー（障がい者就労支援バザー）",
+      "url": "https://sakata.mypl.net/event/00000481805/",
+      "category": "市、フリーマーケット",
+      "shop": "",
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "dateText": "2026年12月14日(月) ～ 12月18日(金) 12月14日（月）・15日（火）・17日（木）・18日（金）の11：00～13：30 12月16日（水）の11：30～14…",
+      "place": "酒田市役所",
+      "price": "事業所ごとの会計です。支払方法は現金のみです。（たぶの木、ひまわり園を除く）",
+      "periodStart": "2026-12-14",
+      "periodEnd": "2026-12-18"
     },
     {
       "title": "学生食料支援",
