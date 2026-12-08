@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T03:51:19.802Z",
+  "updatedAt": "2026-12-08T10:04:14.896Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-08T03:51:19.802Z",
-      "count": 6
+      "at": "2026-12-08T10:04:14.896Z",
+      "count": 5
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-08T03:51:19.802Z",
+      "at": "2026-12-08T10:04:14.896Z",
       "count": 16
     }
   },
@@ -47,13 +47,6 @@
       "url": "https://www.city.sakata.lg.jp/shisei/fukushicyou/tubuyakibar2023.html",
       "genre": "イベント",
       "deadline": "2026-12-10"
-    },
-    {
-      "date": "2026-10-27",
-      "title": "救命入門コースを開催します。（12月19日開催）",
-      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon1219.html",
-      "genre": "イベント",
-      "deadline": "2026-12-19"
     }
   ],
   "myplEvents": [
