@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T10:44:40.986Z",
+  "updatedAt": "2026-12-08T10:30:17.059Z",
   "sources": {
     "press": {
       "ok": true,
-      "at": "2026-12-07T10:44:40.986Z"
+      "at": "2026-12-08T10:30:17.059Z"
     },
     "kouhou": {
       "ok": true,
@@ -11,9 +11,15 @@
     }
   },
   "press": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-08",
     "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html",
     "items": [
+      {
+        "date": "2026-12-07",
+        "title": "令和8年12月7日定例プレスリリース（中町エリアの未来を描く公開企画会議の開催 他9件）",
+        "size": "7,410KB",
+        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20261207.pdf"
+      },
       {
         "date": "2026-11-30",
         "title": "令和8年11月30日定例プレスリリース（お仕事留学プロジェクト企画提案会の開催 他2件）",
@@ -79,12 +85,6 @@
         "title": "令和8年9月24日定例プレスリリース（小学校アウトリーチの開催 他7件）",
         "size": "2,866KB",
         "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20260924.pdf"
-      },
-      {
-        "date": "2026-09-14",
-        "title": "令和8年9月14日定例プレスリリース（災害時等における物資供給に関する協定の締結式の開催 他8件）",
-        "size": "1,193KB",
-        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20260914.pdf"
       }
     ]
   },
