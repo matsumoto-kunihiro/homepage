@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T11:28:11.898Z",
+  "updatedAt": "2026-12-15T11:04:45.082Z",
   "sources": {
     "press": {
       "ok": true,
-      "at": "2026-12-14T11:28:11.898Z"
+      "at": "2026-12-15T11:04:45.082Z"
     },
     "kouhou": {
       "ok": true,
@@ -11,9 +11,15 @@
     }
   },
   "press": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-15",
     "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html",
     "items": [
+      {
+        "date": "2026-12-14",
+        "title": "令和8年12月14日定例プレスリリース（酒田光陵高等学校情報科生徒向けIT企業説明会の開催 他3件）",
+        "size": "540KB",
+        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20261214.pdf"
+      },
       {
         "date": "2026-12-07",
         "title": "令和8年12月7日定例プレスリリース（中町エリアの未来を描く公開企画会議の開催 他9件）",
@@ -79,12 +85,6 @@
         "title": "令和8年9月28日定例プレスリリース（新田嘉一氏お別れの会について 他9件）",
         "size": "6,389KB",
         "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20260928.pdf"
-      },
-      {
-        "date": "2026-09-24",
-        "title": "令和8年9月24日定例プレスリリース（小学校アウトリーチの開催 他7件）",
-        "size": "2,866KB",
-        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20260924.pdf"
       }
     ]
   },
