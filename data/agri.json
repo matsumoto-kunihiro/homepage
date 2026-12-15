@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-05T23:43:37.725Z",
+  "updatedAt": "2026-12-15T01:13:31.546Z",
   "sources": {
     "city": {
       "ok": true,
-      "at": "2026-12-05T23:43:37.725Z",
+      "at": "2026-12-15T01:13:31.546Z",
       "count": 15,
       "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html"
     },
     "pref": {
       "ok": true,
-      "at": "2026-12-05T23:43:37.725Z",
+      "at": "2026-12-15T01:13:31.546Z",
       "count": 13,
       "url": "https://www.pref.yamagata.jp/sangyo/nourinsuisangyou/nogyo/shien/index.html"
     },
     "maff": {
       "ok": true,
-      "at": "2026-12-05T23:43:37.725Z",
-      "count": 4,
+      "at": "2026-12-15T01:13:31.546Z",
+      "count": 5,
       "url": "https://www.maff.go.jp/j/supply/hozyo/index.html"
     },
     "lid": {
       "ok": true,
-      "at": "2026-12-05T23:43:37.725Z",
+      "at": "2026-12-15T01:13:31.546Z",
       "count": 7,
       "url": "http://www.o-machikou.jp/"
     }
@@ -213,24 +213,6 @@
       "checkedAt": "2026-12-06"
     },
     {
-      "title": "【参加受付中！】農業における外国人材受入セミナーを開催します",
-      "url": "https://www.pref.yamagata.jp/140034/20251215gaikokuzinnsemina-.html",
-      "group": "経営支援",
-      "summary": "【参加受付中!】農業における外国人材受入セミナーを開催します",
-      "updated": "2025-12-19",
-      "deadline": null,
-      "checkedAt": "2026-12-06"
-    },
-    {
-      "title": "農業経営力向上研修会の開催について",
-      "url": "https://www.pref.yamagata.jp/337043/nosei/20260206.html",
-      "group": "経営支援",
-      "summary": "農業経営力向上研修会を開催します",
-      "updated": "2026-11-12",
-      "deadline": "2026-12-11",
-      "checkedAt": "2026-12-06"
-    },
-    {
       "title": "令和8年度補助金等の逆引き事典について",
       "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/keikakukaigiyosan/gyakubiki/r8gyakubikihojyokin.html",
       "group": "経営支援",
@@ -258,6 +240,24 @@
       "checkedAt": "2026-12-06"
     },
     {
+      "title": "スマート技術体系への包括的転換加速化総合対策事業",
+      "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/shien/sumaten.html",
+      "group": "経営支援",
+      "updated": "2026-12-14",
+      "summary": "スマート農業技術を活用し、その導入効果を大幅に高める栽培体系への抜本的な転換等の取組みを総合的に支援します。",
+      "deadline": null,
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "title": "【参加受付中！】農業分野における外国人材受入セミナーを開催します",
+      "url": "https://www.pref.yamagata.jp/140034/2026gaikokujinzaiseminar.html",
+      "group": "経営支援",
+      "updated": "2026-12-07",
+      "summary": "【参加受付中!】農業分野における外国人材受入セミナーを開催します",
+      "deadline": "2027-01-29",
+      "checkedAt": "2026-12-15"
+    },
+    {
       "title": "農山漁村振興交付金（地域資源活用価値創出対策）のうち創出支援型、産業支援型、農泊推進型について",
       "url": "https://www.pref.yamagata.jp/140031/nosangyosonshinkokohukin/top.html",
       "group": "6次産業",
@@ -277,6 +277,14 @@
     }
   ],
   "maff": [
+    {
+      "title": "令和7年度新たな生産・流通モデルづくり事業の第6次公募の実施について",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261209_160_1.html",
+      "updated": "2026-12-09",
+      "deadline": "2026-12-16",
+      "deadlineText": "",
+      "group": "国の補助事業（公募）"
+    },
     {
       "title": "令和8年度官民連携新技術研究開発事業の公募について（第2回）",
       "url": "https://www.maff.go.jp/j/supply/hozyo/nousin/261125_121-1.html",
