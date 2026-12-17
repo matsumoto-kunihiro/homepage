@@ -1,24 +1,31 @@
 {
-  "updatedAt": "2026-12-17T03:28:38.298Z",
+  "updatedAt": "2026-12-17T09:41:53.835Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-17T03:28:38.298Z",
-      "count": 4
+      "at": "2026-12-17T09:41:53.835Z",
+      "count": 5
     },
     "myplEvents": {
-      "ok": true,
+      "ok": false,
       "at": "2026-12-17T03:28:38.298Z",
-      "count": 13
+      "error": "https://sakata.mypl.net/event/: HTTP 403"
     }
   },
   "machiiroEvents": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-17",
       "title": "公園の利用制限について",
       "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
       "genre": "イベント",
-      "deadline": null
+      "deadline": "2026-12-21"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "【次回開催日：1月14日（木曜）】つぶやきBARを開催します",
+      "url": "https://www.city.sakata.lg.jp/shisei/fukushicyou/tubuyakibar2023.html",
+      "genre": "イベント",
+      "deadline": "2027-01-14"
     },
     {
       "date": "2026-12-02",
