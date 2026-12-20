@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T21:27:00.571Z",
+  "updatedAt": "2026-12-20T03:28:11.594Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-19T21:27:00.571Z",
-      "count": 5
+      "at": "2026-12-20T03:28:11.594Z",
+      "count": 4
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-19T21:27:00.571Z",
+      "at": "2026-12-20T03:28:11.594Z",
       "count": 9
     }
   },
@@ -40,13 +40,6 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon0119.html",
       "genre": "イベント",
       "deadline": "2027-01-19"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "はっぴいバザー開催のお知らせ",
-      "url": "https://www.city.sakata.lg.jp/kenko/syogaifukushi/baza-kaisai.html",
-      "genre": "イベント",
-      "deadline": "2027-03-19"
     }
   ],
   "myplEvents": [
