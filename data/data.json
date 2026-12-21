@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-21T03:43:11.953Z",
+  "updatedAt": "2026-12-21T09:51:53.161Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-21T03:43:11.953Z",
+      "at": "2026-12-21T09:51:53.161Z",
       "count": 4
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-21T03:43:11.953Z",
+      "at": "2026-12-21T09:51:53.161Z",
       "count": 11
     }
   },
   "machiiroEvents": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "title": "公園の利用制限について",
       "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
       "genre": "イベント",
-      "deadline": "2026-12-21"
+      "deadline": null
     },
     {
       "date": "2026-12-15",
