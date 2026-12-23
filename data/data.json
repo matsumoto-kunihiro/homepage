@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23T09:24:18.530Z",
+  "updatedAt": "2026-12-23T16:22:52.358Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-23T09:24:18.530Z",
+      "at": "2026-12-23T16:22:52.358Z",
       "count": 4
     },
     "myplEvents": {
-      "ok": true,
+      "ok": false,
       "at": "2026-12-23T09:24:18.530Z",
-      "count": 12
+      "error": "https://sakata.mypl.net/event/: HTTP 403"
     }
   },
   "machiiroEvents": [
