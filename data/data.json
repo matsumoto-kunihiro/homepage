@@ -1,18 +1,32 @@
 {
-  "updatedAt": "2026-12-25T01:11:25.377Z",
+  "updatedAt": "2026-12-25T09:42:33.519Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-25T01:11:25.377Z",
-      "count": 5
+      "at": "2026-12-25T09:42:33.519Z",
+      "count": 7
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-25T01:11:25.377Z",
-      "count": 11
+      "at": "2026-12-25T09:42:33.519Z",
+      "count": 12
     }
   },
   "machiiroEvents": [
+    {
+      "date": "2026-12-25",
+      "title": "公園の利用制限について",
+      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
+      "genre": "イベント",
+      "deadline": "2026-12-28"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "【投票受付中】酒田のラーメンがカップラーメンに！～第1回ご当地凄麺オーディション～",
+      "url": "https://www.city.sakata.lg.jp/sangyo/sugomen.html",
+      "genre": "イベント",
+      "deadline": "2027-01-17"
+    },
     {
       "date": "2026-12-23",
       "title": "交流ひろばInstagram ＠sakata_koryuhiroba はじめました！",
@@ -21,11 +35,11 @@
       "deadline": null
     },
     {
-      "date": "2026-12-21",
-      "title": "公園の利用制限について",
-      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
+      "date": "2026-12-23",
+      "title": "「ラーメン県そば王国」フェスタinさかたが開催されます",
+      "url": "https://www.city.sakata.lg.jp/sangyo/mtsuri/ramensoba.html",
       "genre": "イベント",
-      "deadline": null
+      "deadline": "2027-01-23"
     },
     {
       "date": "2026-12-15",
@@ -131,6 +145,14 @@
       "price": "入館料 一般490円、高校生240円、小・中学生140円",
       "periodStart": "2026-11-16",
       "periodEnd": "2027-02-15"
+    },
+    {
+      "title": "ポイント10倍デー",
+      "url": "https://sakata.mypl.net/shop/00000356158/news?d=3496352",
+      "category": "お店のイベント",
+      "shop": "和豚もちぶた 直売所",
+      "start": "2026-12-26",
+      "end": "2026-12-29"
     },
     {
       "title": "まほうのじゅうたんおはなし会",
