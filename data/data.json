@@ -1,18 +1,25 @@
 {
-  "updatedAt": "2026-12-25T16:20:39.433Z",
+  "updatedAt": "2026-12-26T01:00:01.644Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-25T16:20:39.433Z",
-      "count": 7
+      "at": "2026-12-26T01:00:01.644Z",
+      "count": 8
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-25T16:20:39.433Z",
+      "at": "2026-12-26T01:00:01.644Z",
       "count": 10
     }
   },
   "machiiroEvents": [
+    {
+      "date": "2026-12-25",
+      "title": "松屋銀座で傘福が展示されます",
+      "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/matsuya-kasafuku.html",
+      "genre": "イベント",
+      "deadline": "2027-01-04"
+    },
     {
       "date": "2026-12-25",
       "title": "公園の利用制限について",
