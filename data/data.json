@@ -1,31 +1,45 @@
 {
-  "updatedAt": "2026-12-28T00:50:23.907Z",
+  "updatedAt": "2026-12-28T10:39:55.752Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-28T00:50:23.907Z",
-      "count": 8
+      "at": "2026-12-28T10:39:55.752Z",
+      "count": 9
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-28T00:50:23.907Z",
+      "at": "2026-12-28T10:39:55.752Z",
       "count": 9
     }
   },
   "machiiroEvents": [
+    {
+      "date": "2026-12-28",
+      "title": "黒森歌舞伎正月公演の開催について",
+      "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/minzokugeino/kuromorikabuki.html",
+      "genre": "イベント",
+      "deadline": "2027-03-07"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "「SAKATA PR動画コンテスト in English 2026」受賞作品の上映＆展示を行います！",
+      "url": "https://www.city.sakata.lg.jp/bunka/kokusaikouryukyokai/awardceremony2026.html",
+      "genre": "イベント",
+      "deadline": "2027-01-22"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "公園の利用制限について",
+      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
+      "genre": "イベント",
+      "deadline": "2027-01-08"
+    },
     {
       "date": "2026-12-25",
       "title": "松屋銀座で傘福が展示されます",
       "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/matsuya-kasafuku.html",
       "genre": "イベント",
       "deadline": "2027-01-04"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "公園の利用制限について",
-      "url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/seibi03202612010907.html",
-      "genre": "イベント",
-      "deadline": "2026-12-28"
     },
     {
       "date": "2026-12-24",
@@ -61,13 +75,6 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/hureaiconcert.html",
       "genre": "イベント",
       "deadline": "2027-02-06"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "応急手当『救命入門コース』を開催します。（1月19日開催）",
-      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon0119.html",
-      "genre": "イベント",
-      "deadline": "2027-01-19"
     }
   ],
   "myplEvents": [
