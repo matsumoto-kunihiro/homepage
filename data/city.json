@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T20:14:31.617Z",
+  "updatedAt": "2026-12-29T17:27:50.016Z",
   "sources": {
     "press": {
       "ok": true,
-      "at": "2026-12-28T20:14:31.617Z"
+      "at": "2026-12-29T17:27:50.016Z"
     },
     "kouhou": {
       "ok": true,
@@ -11,9 +11,21 @@
     }
   },
   "press": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-29",
     "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.html",
     "items": [
+      {
+        "date": "2026-12-28",
+        "title": "令和8年12月28日定例プレスリリース（東北公益文科大学生の考える陸羽西線利用促進アイデア発表 他4件）",
+        "size": "1,680KB",
+        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20261228.pdf"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "令和8年12月21日定例プレスリリース（第36回「雪の能」まつやま大寒能の開催 他1件）",
+        "size": "1,288KB",
+        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20261221.pdf"
+      },
       {
         "date": "2026-12-14",
         "title": "令和8年12月14日定例プレスリリース（酒田光陵高等学校情報科生徒向けIT企業説明会の開催 他3件）",
@@ -73,18 +85,6 @@
         "title": "令和8年10月13日定例プレスリリース（山形新幹線庄内延伸に関する講演会の開催 他4件）",
         "size": "1,085KB",
         "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20261013.pdf"
-      },
-      {
-        "date": "2026-10-05",
-        "title": "令和8年10月5日定例プレスリリース（東北エプソン株式会社･酒田光陵高校･酒田市による写真でおもてなし共創企画 他7件）",
-        "size": "6,267KB",
-        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20261005re.pdf"
-      },
-      {
-        "date": "2026-09-28",
-        "title": "令和8年9月28日定例プレスリリース（新田嘉一氏お別れの会について 他9件）",
-        "size": "6,389KB",
-        "url": "https://www.city.sakata.lg.jp/shisei/kouho/jyohohasshin/pressrelease.files/20260928.pdf"
       }
     ]
   },
