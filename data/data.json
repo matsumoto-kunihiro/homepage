@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T03:32:50.509Z",
+  "updatedAt": "2026-12-29T10:17:03.450Z",
   "sources": {
     "machiiroEvents": {
       "ok": true,
-      "at": "2026-12-29T03:32:50.509Z",
-      "count": 9
+      "at": "2026-12-29T10:17:03.450Z",
+      "count": 10
     },
     "myplEvents": {
       "ok": true,
-      "at": "2026-12-29T03:32:50.509Z",
+      "at": "2026-12-29T10:17:03.450Z",
       "count": 9
     }
   },
@@ -75,6 +75,13 @@
       "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/syobooshirase/hureaiconcert.html",
       "genre": "イベント",
       "deadline": "2027-02-06"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "応急手当『救命入門コース』を開催します。（1月19日開催）",
+      "url": "https://www.city.sakata.lg.jp/bousai/syobokyukyu/kousyukaisai/nyuumon0119.html",
+      "genre": "イベント",
+      "deadline": "2027-01-19"
     }
   ],
   "myplEvents": [
