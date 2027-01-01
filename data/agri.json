@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T01:13:31.546Z",
+  "updatedAt": "2027-01-01T00:38:36.051Z",
   "sources": {
     "city": {
       "ok": true,
-      "at": "2026-12-15T01:13:31.546Z",
-      "count": 15,
+      "at": "2027-01-01T00:38:36.051Z",
+      "count": 14,
       "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/seido_nosei.html"
     },
     "pref": {
       "ok": true,
-      "at": "2026-12-15T01:13:31.546Z",
+      "at": "2027-01-01T00:38:36.051Z",
       "count": 13,
       "url": "https://www.pref.yamagata.jp/sangyo/nourinsuisangyou/nogyo/shien/index.html"
     },
     "maff": {
       "ok": true,
-      "at": "2026-12-15T01:13:31.546Z",
-      "count": 5,
+      "at": "2027-01-01T00:38:36.051Z",
+      "count": 2,
       "url": "https://www.maff.go.jp/j/supply/hozyo/index.html"
     },
     "lid": {
       "ok": true,
-      "at": "2026-12-15T01:13:31.546Z",
+      "at": "2027-01-01T00:38:36.051Z",
       "count": 7,
       "url": "http://www.o-machikou.jp/"
     }
@@ -146,15 +146,6 @@
       "updated": "2026-09-02",
       "deadline": "2027-01-08",
       "checkedAt": "2026-12-06"
-    },
-    {
-      "title": "農業者向けの環境負担軽減栽培技術の研修会を実施します！",
-      "url": "https://www.city.sakata.lg.jp/sangyo/nogyo/news/nosei052024071114083.html",
-      "group": "お知らせ",
-      "summary": "農業者向けの環境負担軽減栽培技術の研修会を実施します!",
-      "updated": "2026-10-14",
-      "deadline": null,
-      "checkedAt": "2026-12-06"
     }
   ],
   "pref": [
@@ -243,8 +234,8 @@
       "title": "スマート技術体系への包括的転換加速化総合対策事業",
       "url": "https://www.pref.yamagata.jp/140001/sangyo/nourinsuisangyou/nogyo/shien/sumaten.html",
       "group": "経営支援",
-      "updated": "2026-12-14",
       "summary": "スマート農業技術を活用し、その導入効果を大幅に高める栽培体系への抜本的な転換等の取組みを総合的に支援します。",
+      "updated": "2026-12-14",
       "deadline": null,
       "checkedAt": "2026-12-15"
     },
@@ -252,8 +243,8 @@
       "title": "【参加受付中！】農業分野における外国人材受入セミナーを開催します",
       "url": "https://www.pref.yamagata.jp/140034/2026gaikokujinzaiseminar.html",
       "group": "経営支援",
-      "updated": "2026-12-07",
       "summary": "【参加受付中!】農業分野における外国人材受入セミナーを開催します",
+      "updated": "2026-12-07",
       "deadline": "2027-01-29",
       "checkedAt": "2026-12-15"
     },
@@ -278,42 +269,18 @@
   ],
   "maff": [
     {
-      "title": "令和7年度新たな生産・流通モデルづくり事業の第6次公募の実施について",
-      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261209_160_1.html",
-      "updated": "2026-12-09",
-      "deadline": "2026-12-16",
-      "deadlineText": "",
-      "group": "国の補助事業（公募）"
-    },
-    {
-      "title": "令和8年度官民連携新技術研究開発事業の公募について（第2回）",
-      "url": "https://www.maff.go.jp/j/supply/hozyo/nousin/261125_121-1.html",
-      "updated": "2026-11-25",
-      "deadline": "2026-12-16",
-      "deadlineText": "",
-      "group": "国の補助事業（公募）"
-    },
-    {
-      "title": "令和8年度（令和7年度補正）畑作物産地生産体制確立・強化緊急対策事業のうちかんしょ生産性向上支援事業（でん粉原料用かんしょ産地対策事業）の4次公募について",
-      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261130_190-2.html",
-      "updated": "2026-11-30",
-      "deadline": "2026-12-18",
-      "deadlineText": "",
-      "group": "国の補助事業（公募）"
-    },
-    {
-      "title": "令和8年度（令和7年度補正）畑作物産地生産体制確立・強化緊急対策事業のうちさとうきび生産性向上緊急支援事業の4次公募について",
-      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261130_190-1.html",
-      "updated": "2026-11-30",
-      "deadline": "2026-12-18",
+      "title": "持続的生産強化緊急対策（令和8年熊本地震対応産地緊急支援事業）に係る公募（第3回）について",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261221_111_1.html",
+      "updated": "2026-12-21",
+      "deadline": "2027-01-08",
       "deadlineText": "",
       "group": "国の補助事業（公募）"
     },
     {
       "title": "令和8年度麦類供給円滑化事業（令和7年度補正予算）に係る公募について",
-      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261125_130-1.html",
-      "updated": "2026-11-25",
-      "deadline": "2026-12-18",
+      "url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261225_130-1.html",
+      "updated": "2026-12-25",
+      "deadline": "2027-01-15",
       "deadlineText": "",
       "group": "国の補助事業（公募）"
     }
